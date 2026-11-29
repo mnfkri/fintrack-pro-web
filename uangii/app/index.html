@@ -158,31 +158,31 @@
 
       <!-- Navigation -->
       <nav class="flex flex-col gap-1.5" aria-label="Main Navigation">
-        <button class="nav-item active flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="dashboard">
+        <button class="nav-item active flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="dashboard">
           <span class="material-symbols-outlined text-[20px]">space_dashboard</span>
           <span>Beranda</span>
         </button>
-        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="transactions">
+        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="transactions">
           <span class="material-symbols-outlined text-[20px]">receipt_long</span>
           <span>Transaksi</span>
         </button>
-        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="wallets">
+        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="wallets">
           <span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
           <span>Dompet &amp; RDN</span>
         </button>
-        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="investments">
+        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="investments">
           <span class="material-symbols-outlined text-[20px]">monitoring</span>
           <span>Investasi</span>
         </button>
-        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="planning">
+        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="planning">
           <span class="material-symbols-outlined text-[20px]">event_upcoming</span>
           <span>Perencanaan</span>
         </button>
-        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="analytics">
+        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="analytics">
           <span class="material-symbols-outlined text-[20px]">insights</span>
           <span>Analitik</span>
         </button>
-        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-view="sync">
+        <button class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-[14px] font-semibold text-text-muted hover:text-text-primary hover:bg-white/5 transition-all text-left" data-nav="sync">
           <span class="material-symbols-outlined text-[20px]">cloud_sync</span>
           <span>Sync &amp; Cadangan</span>
         </button>
@@ -229,7 +229,7 @@
       </span>
 
       <!-- Primary CTA -->
-      <button id="btnOpenTxModal" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-primary-fixed to-income-surplus text-on-primary-ink font-bold text-[13px] shadow-[0_0_20px_rgba(48,209,88,0.3)] hover:brightness-105 active:scale-95 transition-all">
+      <button id="btnOpenAdd" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-primary-fixed to-income-surplus text-on-primary-ink font-bold text-[13px] shadow-[0_0_20px_rgba(48,209,88,0.3)] hover:brightness-105 active:scale-95 transition-all">
         <span class="material-symbols-outlined text-[18px]">add</span>
         <span class="hidden sm:inline">Catat Transaksi</span>
         <span class="sm:hidden">Catat</span>
@@ -508,25 +508,30 @@
     </div>
   </main>
 
+  <!-- Mobile FAB -->
+  <button id="mobileFab" type="button" aria-label="Catat Transaksi" class="lg:hidden fixed right-4 bottom-20 z-40 w-12 h-12 rounded-2xl bg-gradient-to-br from-primary-fixed to-income-surplus text-on-primary-ink shadow-[0_8px_24px_rgba(48,209,88,0.4)] flex items-center justify-center active:scale-95 transition-transform">
+    <span class="material-symbols-outlined text-[24px]">add</span>
+  </button>
+
   <!-- Mobile Bottom Navigation -->
   <nav class="lg:hidden fixed bottom-0 left-0 right-0 h-16 bg-sidebar-glass backdrop-blur-2xl border-t border-border-hairline z-40 px-2 flex items-center justify-around">
-    <button class="nav-item active flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-view="dashboard">
+    <button class="nav-item active flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-nav="dashboard">
       <span class="material-symbols-outlined text-[20px]">space_dashboard</span>
       <span>Beranda</span>
     </button>
-    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-view="transactions">
+    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-nav="transactions">
       <span class="material-symbols-outlined text-[20px]">receipt_long</span>
       <span>Transaksi</span>
     </button>
-    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-view="wallets">
+    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-nav="wallets">
       <span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
       <span>Dompet</span>
     </button>
-    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-view="planning">
+    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-nav="planning">
       <span class="material-symbols-outlined text-[20px]">event_upcoming</span>
       <span>Rencana</span>
     </button>
-    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-view="sync">
+    <button class="nav-item flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-semibold text-text-muted" data-nav="sync">
       <span class="material-symbols-outlined text-[20px]">cloud_sync</span>
       <span>Sync</span>
     </button>
