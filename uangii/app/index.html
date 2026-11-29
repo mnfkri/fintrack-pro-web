@@ -61,8 +61,8 @@
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(183, 245, 138, 0.16); border-radius: 9999px; }
     .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24; }
-    .view-section { display: none; animation: viewFadeIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-    .view-section.active { display: block; }
+    .view { display: none; animation: viewFadeIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .view.active { display: block; }
     @keyframes viewFadeIn {
       from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
@@ -247,7 +247,7 @@
     <div class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-7">
 
       <!-- ==================== VIEW: DASHBOARD ==================== -->
-      <section id="view-dashboard" class="view-section active space-y-6">
+      <section id="view-dashboard" class="view active space-y-6">
         <!-- Quick Smart Entry Bar -->
         <form id="quickForm" class="glass-card rounded-2xl p-3 sm:p-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
           <div class="flex items-center gap-2.5 flex-1 bg-input-surface border border-border-hairline rounded-xl px-3.5 py-2.5 focus-within:border-border-active transition-colors">
@@ -322,7 +322,7 @@
       </section>
 
       <!-- ==================== VIEW: TRANSACTIONS ==================== -->
-      <section id="view-transactions" class="view-section space-y-5">
+      <section id="view-transactions" class="view space-y-5">
         <div class="glass-card rounded-2xl p-4 flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 flex-1">
             <input id="filterSearch" type="search" placeholder="Cari catatan atau kategori..." class="bg-input-surface border border-border-hairline rounded-xl px-3.5 py-2 text-[13px] text-text-primary placeholder:text-text-muted focus:outline-none focus:border-border-active" />
@@ -349,7 +349,7 @@
       </section>
 
       <!-- ==================== VIEW: WALLETS ==================== -->
-      <section id="view-wallets" class="view-section space-y-5">
+      <section id="view-wallets" class="view space-y-5">
         <form id="walletForm" class="glass-card rounded-2xl p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
           <div>
             <label class="block text-[11px] font-bold uppercase tracking-wider text-text-muted mb-1.5">Nama Dompet</label>
@@ -381,7 +381,7 @@
       </section>
 
       <!-- ==================== VIEW: INVESTMENTS ==================== -->
-      <section id="view-investments" class="view-section space-y-5">
+      <section id="view-investments" class="view space-y-5">
         <div class="glass-card rounded-2xl p-5">
           <div class="flex items-center justify-between mb-4">
             <div>
@@ -394,7 +394,7 @@
       </section>
 
       <!-- ==================== VIEW: PLANNING ==================== -->
-      <section id="view-planning" class="view-section space-y-5">
+      <section id="view-planning" class="view space-y-5">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
           <div class="glass-card rounded-2xl p-5">
             <h2 class="text-[16px] font-bold text-text-primary mb-3">Anggaran Bulanan</h2>
@@ -420,7 +420,7 @@
       </section>
 
       <!-- ==================== VIEW: ANALYTICS ==================== -->
-      <section id="view-analytics" class="view-section space-y-5">
+      <section id="view-analytics" class="view space-y-5">
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div class="glass-card rounded-2xl p-5">
             <span class="text-[11px] font-bold uppercase tracking-wider text-text-muted">Saving Rate</span>
@@ -455,7 +455,7 @@
       </section>
 
       <!-- ==================== VIEW: SYNC & BACKUP ==================== -->
-      <section id="view-sync" class="view-section space-y-5">
+      <section id="view-sync" class="view space-y-5">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
           <div class="glass-card rounded-2xl p-6 space-y-4">
             <div class="flex items-center justify-between">
