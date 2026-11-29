@@ -904,13 +904,13 @@
     });
   });
 
-  document.getElementById('btnCancelTxModal')?.addEventListener('click', () => modal?.classList.remove('open'));
-  document.getElementById('btnCloseTxModal')?.addEventListener('click', () => modal?.classList.remove('open'));
+  document.getElementById('btnCancelTxModal')?.addEventListener('click', () => modal?.close?.());
+  document.getElementById('btnCloseTxModal')?.addEventListener('click', () => modal?.close?.());
 
   document.addEventListener('keydown', (e) => {
-    if (!modal || !modal.classList.contains('open')) return;
+    if (!modal || !modal.open) return;
     if (e.key === 'Escape') {
-      modal.classList.remove('open');
+      modal.close();
     } else if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
       e.preventDefault();
       form?.requestSubmit();
