@@ -138,7 +138,7 @@
     },
 
     autoCapture: {
-      label: 'Auto-Capture Notifikasi',
+      label: 'Catat dari Notifikasi',
       badge: 'OPSIONAL · 100% LOKAL',
       description: 'Membaca notifikasi bank/e-wallet yang Anda pilih secara ephemeral di memori perangkat. OTP, PIN, dan promo otomatis dibuang—hanya transaksi sah yang menjadi draf siap konfirmasi.',
       tab: 3,
@@ -565,7 +565,7 @@
           <small>Keystore Perangkat</small>
         </div>
         <div class="uc-vchip uc-v1"><span>🔐</span><div><b>Biometrik &amp; PIN</b><small>Android Keyguard</small></div></div>
-        <div class="uc-vchip uc-v2"><span>🔔</span><div><b>Auto-Capture Lokal</b><small>OTP &amp; PIN dibuang</small></div></div>
+        <div class="uc-vchip uc-v2"><span>🔔</span><div><b>Catat dari Notifikasi</b><small>OTP &amp; PIN dibuang</small></div></div>
         <div class="uc-vchip uc-v3"><span>☁️</span><div><b>Drive AES-256-GCM</b><small>PBKDF2 · Sandi Brankas</small></div></div>
         <div class="uc-vchip uc-v4"><span>🧼</span><div><b>PII Masking Fio</b><small>Konteks cloud terkendali</small></div></div>
       </div>`
