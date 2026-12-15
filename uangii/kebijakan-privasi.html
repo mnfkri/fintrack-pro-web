@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kebijakan Privasi — Uangii</title>
-  <meta name="description" content="Kebijakan Privasi Versi 2.0 untuk aplikasi Uangii 1.2.7 dari Emtitra Production.">
+  <meta name="description" content="Kebijakan Privasi Versi 2.1 untuk aplikasi Uangii 1.3 dari Emtitra Production.">
   <meta name="theme-color" content="#080c0b">
   <link rel="icon" href="assets/brand/favicon.png">
   <link rel="canonical" href="https://fintrack.digital/uangii/kebijakan-privasi.html">
@@ -63,17 +63,17 @@
       <article class="legal-document">
         <span class="law-tag">Kebijakan Privasi &amp; Pelindungan Data • Versi 2.0</span>
         <h1>Kebijakan Privasi Uangii</h1>
-        <p class="updated">Terakhir diperbarui: 26 November 2026 | Versi 2.0 | Uangii 1.2.7 • Emtitra Production</p>
+        <p class="updated">Terakhir diperbarui: 15 Desember 2026 | Versi 2.1 | Uangii 1.3 • Emtitra Production</p>
 
         <p>Uangii membantu pencatatan keuangan pribadi dan keluarga. Kebijakan ini menjelaskan penyimpanan utama di perangkat serta layanan terhubung yang dapat digunakan melalui pengaturan aplikasi.</p>
 
         <h2>Catatan pribadi &amp; Tools Uangii di perangkat</h2>
         <p>Database utama transaksi, dompet, anggaran, investasi, serta data alat bantu harian (Split Bill, Mode Trip &amp; Event, Daftar Belanja, Brankas Struk &amp; Garansi, Kalkulator Zakat, dan Uangii Rewind) disimpan secara lokal di perangkat menggunakan SQLCipher. PIN atau biometrik dapat membantu membatasi akses aplikasi. Penyimpanan lokal tidak menghilangkan risiko kehilangan perangkat atau akses tanpa izin.</p>
 
-        <h2>Fio offline dan Gemini Cloud</h2>
+        <h2>Fio offline dan Fio AI Cloud</h2>
         <ul>
           <li><strong>Mode bawaan offline:</strong> pemrosesan Fio dilakukan di perangkat. Dikte menggunakan layanan pengenalan suara perangkat, yang dapat memiliki pengaturan dan kebutuhan koneksi sendiri.</li>
-          <li><strong>Gemini Cloud:</strong> saat Anda menggunakan mode ini, aplikasi mengirim pertanyaan, riwayat percakapan terbaru, dan konteks finansial ke layanan Gemini. Konteks dapat mencakup nominal pemasukan, pengeluaran, saldo, hutang/piutang, dan portofolio. Penyaringan teks membantu mengurangi informasi identitas, tetapi tidak berarti semua nominal dihapus.</li>
+          <li><strong>Fio AI Cloud (Personal Pro ke atas):</strong> saat Anda menggunakan mode ini, permintaan diproses oleh layanan Google Gemini; aplikasi mengirim pertanyaan, riwayat percakapan terbaru, dan konteks finansial ke layanan Gemini. Konteks dapat mencakup nominal pemasukan, pengeluaran, saldo, hutang/piutang, dan portofolio. Penyaringan teks membantu mengurangi informasi identitas, tetapi tidak berarti semua nominal dihapus.</li>
           <li><strong>Struk:</strong> gunakan mode pemindaian sesuai pengaturan aplikasi. Jika memilih pemindaian melalui Gemini, gambar struk diproses oleh layanan tersebut. Tinjau hasil sebelum menyimpan.</li>
         </ul>
 
@@ -82,10 +82,13 @@
           <li><strong>Ruang Keluarga:</strong> ketika sinkronisasi digunakan, informasi akun, ruang, anggota, dan data yang dibagikan disinkronkan melalui layanan cloud. Akses anggota mengikuti peran dan pengaturan berbagi dompet (<code>PRIVATE</code>, <code>SUMMARY</code>, <code>FULL</code>).</li>
           <li><strong>Cadangan:</strong> Anda dapat membuat cadangan terenkripsi (AES-256-GCM + PBKDF2) ke file atau Google Drive. Cadangan di Drive memerlukan akun dan internet. Menghapus catatan lokal atau aplikasi tidak otomatis menghapus salinan yang sudah disimpan di Drive atau data yang sudah dibagikan ke ruang keluarga.</li>
           <li><strong>Personal Pro &amp; Family VIP:</strong> jika menggunakan langganan, Google Play menangani pembelian. Informasi pembelian digunakan untuk memverifikasi akses VIP; voucher mengikuti alur aktivasi di aplikasi.</li>
-          <li><strong>Situs ini:</strong> Studio dan ilustrasi tampilan aplikasi adalah simulasi berbasis kode di browser. Tautan unduh terhubung ke Google Play. Situs juga memuat font dari Google Fonts.</li>
+          <li><strong>Akun:</strong> Anda dapat memakai aplikasi tanpa akun, atau masuk dengan akun Google maupun Email &amp; kata sandi (dengan verifikasi email). Akun diperlukan untuk Ruang Keluarga, langganan, kuota Fio AI Cloud, dan cadangan; cadangan Google Drive memerlukan akun Google.</li>
+          <li><strong>Harga investasi otomatis (Personal Pro ke atas):</strong> aplikasi mengunduh data harga pasar sekitar sekali sehari lalu mencocokkannya dengan aset Anda di perangkat. Isi portofolio Anda tidak dikirim untuk keperluan ini.</li>
+          <li><strong>Pusat Notifikasi:</strong> riwayat notifikasi aplikasi disimpan lokal di perangkat; item yang sudah dibaca dibersihkan otomatis setelah 30 hari.</li>
+          <li><strong>Situs ini:</strong> Ilustrasi tampilan aplikasi di situs ini memakai data contoh. Tautan unduh terhubung ke Google Play. Situs juga memuat font dari Google Fonts.</li>
         </ul>
 
-        <h2>Auto-Capture Notifikasi Transaksi (Opsional, 100% Lokal)</h2>
+        <h2>Catat dari Notifikasi (Opsional, 100% Lokal)</h2>
         <p>Jika Anda mengaktifkan izin Akses Notifikasi secara sukarela melalui pengaturan aplikasi, Uangii hanya membaca notifikasi dari aplikasi bank atau e-wallet yang Anda pilih sendiri. Pemrosesan teks dilakukan secara sementara (<em>ephemeral</em>) 100% di memori perangkat dan tidak dikirim ke server atau pihak ketiga. Notifikasi yang memuat OTP, PIN, kata sandi, kode verifikasi, promo, atau pesan pribadi otomatis dibuang dan teks mentah notifikasi tidak disimpan ke basis data. Uangii bukan mitra API Open Banking dan Anda dapat mencabut izin ini kapan saja sesuai UU PDP Pasal 40.</p>
 
         <h2>Penghapusan dan data Family</h2>
