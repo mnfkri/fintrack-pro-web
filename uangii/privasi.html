@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privasi &amp; Kriptografi — Uangii</title>
-  <meta name="description" content="Pelajari penguncian perangkat, SQLCipher AES-256, filter Catat dari Notifikasi lokal ephemeral, enkripsi cadangan AES-256-GCM, dan konteks Fio AI di Uangii 1.3.">
+  <title>Privasi &amp; Keamanan — Uangii</title>
+  <meta name="description" content="Di mana data Uangii disimpan dan bagaimana dilindungi: tersimpan dan terkunci di HP, cadangan bersandi di Google Drive milikmu, dan cloud hanya bila kamu pilih.">
   <meta name="theme-color" content="#080c0b">
   <link rel="icon" href="assets/brand/favicon.png">
   <link rel="canonical" href="https://fintrack.digital/uangii/privasi.html">
@@ -55,7 +55,6 @@
       <a href="investasi.html">Investasi &amp; RDN</a>
       <a href="keluarga.html">Ruang Keluarga</a>
       <a href="privasi.html" aria-current="page">Privasi</a>
-      <a href="arsitektur.html">Arsitektur</a>
       <a href="app/">Uangii Web (VIP)</a>
     </nav>
   </header>
@@ -66,139 +65,155 @@
 
       <section class="s-hero">
         <div>
-          <span class="u-eyebrow"><i class="u-dot" aria-hidden="true"></i> PRIVAT SEJAK AWAL, DIJELASKAN TERBUKA</span>
+          <span class="u-eyebrow"><i class="u-dot" aria-hidden="true"></i> PRIVASI &amp; KEAMANAN</span>
           <h1>Uangmu.<br><em>Urusanmu.</em></h1>
-          <p class="s-lead">Privasi yang jujur dan mudah dipahami, bukan sekadar klaim mutlak.</p>
-          <p>Kenali bagaimana Uangii 1.3 mengenkripsi database lokal, menyaring notifikasi transaksi di memori perangkat, melindungi cadangan Drive, dan mengelola konteks untuk fitur cloud pilihanmu.</p>
+          <p class="s-lead">Catatanmu disimpan di HP-mu sendiri, terkunci, dan tidak perlu internet.</p>
+          <p>Uangii hanya terhubung ke internet untuk fitur yang kamu pilih sendiri. Halaman ini menjelaskan di mana datamu berada dan bagaimana ia dilindungi, dengan bahasa sehari-hari.</p>
           <div class="u-actions">
-            <a class="btn btn-primary" href="#lapisan">Eksplorasi proteksi ↓</a>
-            <a class="btn btn-ghost" href="kebijakan-privasi.html">Baca kebijakan privasi ↗</a>
+            <a class="btn btn-primary" href="#penyimpanan">Di mana datamu disimpan ↓</a>
+            <a class="btn btn-ghost" href="kebijakan-privasi.html">Kebijakan Privasi ↗</a>
           </div>
         </div>
         <div class="s-reveal">
           <div data-app-canvas="vault"></div>
-          <p class="us-art-note">Ilustrasi arsitektur keamanan berlapis Uangii 1.3</p>
         </div>
       </section>
 
       <nav class="s-anchor-nav" aria-label="Bagian privasi">
-        <a href="#lapisan">01 / Lapisan proteksi</a>
-        <a href="#kriptografi">02 / Enkripsi &amp; Notifikasi</a>
-        <a href="#kendali">03 / Kendali pengguna</a>
+        <a href="#penyimpanan">01 / Di mana datamu</a>
+        <a href="#perlindungan">02 / Cara melindunginya</a>
+        <a href="#komparasi">03 / Beda dengan aplikasi cloud</a>
+        <a href="#kendali">04 / Kendali di tanganmu</a>
       </nav>
 
-      <section class="s-section" id="lapisan">
+      <span id="lapisan" aria-hidden="true"></span><span id="model" aria-hidden="true"></span><span id="koneksi" aria-hidden="true"></span>
+      <section class="s-section" id="penyimpanan">
         <div class="s-heading s-reveal">
-          <span class="u-eyebrow">PAHAMI LAPISANNYA</span>
-          <h2>Perlindungan berlapis.<br><em>Penjelasan yang terbuka.</em></h2>
-          <p>Pilih lapisan untuk memahami perannya. Visual ini menjelaskan konsep perlindungan arsitektur Uangii.</p>
-        </div>
-        <div class="s-layer-controls" role="group" aria-label="Pilih lapisan perlindungan">
-          <button type="button" data-layer="0" aria-pressed="true"><strong>01 / PERANGKAT</strong>Penguncian &amp; autentikasi</button>
-          <button type="button" data-layer="1" aria-pressed="false"><strong>02 / DATABASE &amp; NOTIFIKASI</strong>SQLCipher &amp; filter lokal</button>
-          <button type="button" data-layer="2" aria-pressed="false"><strong>03 / KONEKSI OPSIONAL</strong>Cadangan, Fio &amp; Keluarga</button>
-        </div>
-        <div class="s-layer-panel">
-          <div class="s-scene" role="img" aria-label="Gembok 3D sebagai ilustrasi lapisan keamanan">
-            <div class="s-lock" aria-hidden="true"></div>
-            <span class="s-scene-label">Peace of mind starts with understanding.</span>
-          </div>
-          <div aria-live="polite" aria-atomic="true">
-            <span class="s-layer-tag" id="layerTag">DEVICE ACCESS</span>
-            <h3 id="layerTitle">Mulai dari akses perangkat.</h3>
-            <p id="layerText">Kunci aplikasi membantu membatasi akses ke catatan keuangan. Autentikasi biometrik memanfaatkan Android BiometricPrompt API di perangkat yang mendukungnya.</p>
-            <div class="s-flow" id="layerFlow" aria-label="Urutan proses">
-              <span>Kunci aplikasi</span><i aria-hidden="true">→</i><span>Autentikasi perangkat</span><i aria-hidden="true">→</i><span>Akses catatan</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="s-section" id="kriptografi">
-        <div class="s-heading s-reveal">
-          <span class="u-eyebrow">ENKRIPSI DAN KONTEKSNYA</span>
-          <h2>Bedakan tempat data berada.<br><em>Pahami perlindungannya.</em></h2>
-          <p>Setiap jalur penyimpanan dan pemrosesan memiliki perlindungan serta batasan tanggung jawabnya masing-masing.</p>
+          <span class="u-eyebrow">DI MANA DATAMU</span>
+          <h2>Tersimpan di HP.<br><em>Terhubung hanya bila kamu mau.</em></h2>
+          <p>Uangii dibuat <em>offline-first</em>: semua pencatatan, Tools, dan grafik bekerja tanpa internet.</p>
         </div>
         <div class="s-grid" data-stagger>
           <article class="s-card u-spot">
             <span class="s-icon" aria-hidden="true">▦</span>
-            <h3>Database lokal SQLCipher</h3>
-            <p>SQLCipher melindungi database utama di perangkat menggunakan enkripsi AES-256 dengan kunci yang dikelola melalui Android Keystore.</p>
-          </article>
-          <article class="s-card u-spot">
-            <span class="s-icon" aria-hidden="true">🔔</span>
-            <h3>Catat dari Notifikasi 100% lokal</h3>
-            <p>Fitur opsional membaca notifikasi bank/e-wallet pilihan secara <em>ephemeral</em> di memori. OTP, PIN, sandi, dan promo dibuang otomatis; teks mentah tidak disimpan atau dikirim ke server.</p>
+            <h3>Di HP-mu</h3>
+            <p>Transaksi, dompet, utang, investasi, dan 8 Tools tersimpan di HP dalam database yang terkunci. Tidak ada server Uangii yang menyimpan catatan harianmu.</p>
           </article>
           <article class="s-card u-spot">
             <span class="s-icon" aria-hidden="true">↥</span>
-            <h3>Cadangan AES-256-GCM</h3>
-            <p>Cadangan file <code>.fintrack</code> dan Google Drive dapat dilindungi sandi brankas AES-256-GCM + derivasi kunci PBKDF2 sebelum diunggah. Pengembang tidak menyimpan sandi brankasmu.</p>
+            <h3>Di Google Drive milikmu</h3>
+            <p>Kalau kamu aktifkan, cadangan dikunci dengan sandi dulu, baru dikirim ke Google Drive pribadimu. Kami tidak bisa membukanya.</p>
           </article>
           <article class="s-card u-spot">
             <span class="s-icon" aria-hidden="true">✦</span>
-            <h3>Konteks untuk Fio AI</h3>
-            <p>Fio offline berjalan di perangkat. Pada mode Gemini Cloud, penyaringan PII membantu mengurangi informasi identitas, namun konteks nominal finansial tetap dikirim sesuai pertanyaanmu.</p>
+            <h3>Di internet, hanya bila dipilih</h3>
+            <p>Fio AI Cloud, pindai struk cloud, harga investasi otomatis, Ruang Keluarga, dan langganan memerlukan internet. Semuanya bisa dimatikan.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="s-section" id="perlindungan">
+        <span id="kriptografi" aria-hidden="true"></span>
+        <div class="s-heading s-reveal">
+          <span class="u-eyebrow">CARA MELINDUNGINYA</span>
+          <h2>Dikunci di setiap langkah.</h2>
+          <p>Penjelasan singkat, dengan detail teknis di bawahnya untuk yang ingin tahu.</p>
+        </div>
+        <div class="s-grid" data-stagger>
+          <article class="s-card u-spot">
+            <span class="s-icon" aria-hidden="true">🔒</span>
+            <h3>Kunci aplikasi</h3>
+            <p>Buka Uangii dengan sidik jari, wajah, atau PIN. Data sidik jari tetap diurus Android dan tidak pernah dikirim ke kami.</p>
+            <small class="s-tech">Teknis: Android BiometricPrompt.</small>
+          </article>
+          <article class="s-card u-spot">
+            <span class="s-icon" aria-hidden="true">▦</span>
+            <h3>Database terenkripsi</h3>
+            <p>Isi database di HP diacak sehingga tidak bisa dibaca aplikasi lain, bahkan bila file-nya disalin.</p>
+            <small class="s-tech">Teknis: SQLCipher AES-256, kunci disimpan di Android Keystore.</small>
+          </article>
+          <article class="s-card u-spot">
+            <span class="s-icon" aria-hidden="true">🔔</span>
+            <h3>Catat dari Notifikasi</h3>
+            <p>Opsional. Notifikasi bank yang kamu pilih dibaca sesaat di HP, lalu jadi draf. Kode OTP, PIN, dan promo langsung dibuang; teks aslinya tidak disimpan atau dikirim.</p>
+          </article>
+          <article class="s-card u-spot">
+            <span class="s-icon" aria-hidden="true">↥</span>
+            <h3>Cadangan bersandi</h3>
+            <p>Cadangan file atau Google Drive dikunci dengan sandi brankas buatanmu. Kami tidak menyimpan sandi itu, jadi jangan sampai lupa.</p>
+            <small class="s-tech">Teknis: AES-256-GCM dengan derivasi kunci PBKDF2.</small>
+          </article>
+          <article class="s-card u-spot">
+            <span class="s-icon" aria-hidden="true">✦</span>
+            <h3>Fio AI</h3>
+            <p>Fio offline bekerja penuh di HP. Di mode Cloud, nama dan data identitas disaring dulu, tetapi angka keuangan yang relevan dengan pertanyaanmu tetap dikirim.</p>
           </article>
           <article class="s-card u-spot">
             <span class="s-icon" aria-hidden="true">◇</span>
-            <h3>Privasi Ruang Keluarga</h3>
-            <p>Dompet pribadi mendukung kontrol <code>PRIVATE</code>, <code>SUMMARY</code>, dan <code>FULL</code> agar kamu selalu tahu mana yang dibagikan ke anggota keluarga.</p>
-          </article>
-          <article class="s-card u-spot">
-            <span class="s-icon" aria-hidden="true">🗑️</span>
-            <h3>Penghapusan Akun Cloud</h3>
-            <p>Tersedia langsung dari menu Pengaturan aplikasi maupun halaman web penghapusan akun tanpa harus menghapus catatan lokalmu.</p>
-            <a href="hapus-akun.html">Panduan hapus akun ↗</a>
+            <h3>Ruang Keluarga</h3>
+            <p>Untuk tiap dompet pribadi, kamu pilih: tidak dibagikan, hanya ringkasan, atau lengkap.</p>
           </article>
         </div>
-        <div class="s-note s-reveal">Enkripsi tidak menggantikan kebiasaan keamanan perangkat. Jaga kunci layar ponsel, akun Google, dan kata sandi brankas cadanganmu karena kehilangan kata sandi cadangan tidak dapat dipulihkan oleh pengembang.</div>
+        <div class="s-note s-reveal">Enkripsi tidak menggantikan kebiasaan aman: pakai kunci layar di HP, jaga akun Google, dan simpan sandi brankas cadanganmu. Sandi yang hilang tidak bisa dipulihkan oleh pengembang.</div>
+      </section>
+
+      <section class="s-section" id="komparasi">
+        <div class="s-heading s-reveal">
+          <span class="u-eyebrow">BEDA DENGAN APLIKASI CLOUD</span>
+          <h2>Apa bedanya dengan aplikasi berbasis server?</h2>
+          <p>Gambaran umum; tiap aplikasi bisa berbeda.</p>
+        </div>
+        <div class="s-compare" data-stagger>
+          <article class="s-compare-row u-spot">
+            <h3>Tempat data</h3>
+            <p><strong>APLIKASI CLOUD</strong>Di server penyedia.</p>
+            <p><strong>UANGII</strong>Di HP-mu, terkunci.</p>
+          </article>
+          <article class="s-compare-row u-spot">
+            <h3>Tanpa internet</h3>
+            <p><strong>APLIKASI CLOUD</strong>Sering terbatas.</p>
+            <p><strong>UANGII</strong>Pencatatan, Tools, dan grafik tetap jalan penuh.</p>
+          </article>
+          <article class="s-compare-row u-spot">
+            <h3>Ganti HP</h3>
+            <p><strong>APLIKASI CLOUD</strong>Cukup masuk ke akun.</p>
+            <p><strong>UANGII</strong>Pulihkan dari cadangan Drive atau file; cadangan terbaru langsung dipakai.</p>
+          </article>
+        </div>
       </section>
 
       <section class="s-section" id="kendali">
         <div class="s-heading s-reveal">
-          <span class="u-eyebrow">RUANGMU, KENDALIMU</span>
-          <h2>Catatanmu punya cerita.<br><em>Kamu yang memegang kendali.</em></h2>
-          <p>Kenali pilihan yang tersedia sebelum mengaktifkan layanan cloud, Catat dari Notifikasi, atau sinkronisasi Ruang Keluarga.</p>
+          <span class="u-eyebrow">KENDALI DI TANGANMU</span>
+          <h2>Kamu yang memutuskan.</h2>
         </div>
         <div class="s-grid" data-stagger>
           <article class="s-card u-spot">
             <span class="s-icon" aria-hidden="true">↗</span>
-            <h3>Tinjau &amp; ekspor</h3>
-            <p>Ekspor laporan PDF, CSV, atau cadangan terenkripsi kapan saja; tinjau privasi sebelum membagikan berkas terbuka.</p>
+            <h3>Ekspor kapan saja</h3>
+            <p>Ambil datamu sebagai PDF, CSV, atau file cadangan kapan pun kamu mau.</p>
           </article>
           <article class="s-card u-spot">
             <span class="s-icon" aria-hidden="true">↔</span>
-            <h3>Cabut izin kapan saja</h3>
-            <p>Izin Akses Notifikasi (UU PDP Pasal 40), mode Gemini Cloud, dan cadangan Google Drive sepenuhnya opsional dan dapat dinonaktifkan kapan saja.</p>
+            <h3>Matikan kapan saja</h3>
+            <p>Izin notifikasi, Fio Cloud, dan cadangan Drive semuanya opsional dan bisa dimatikan dari Pengaturan.</p>
           </article>
           <article class="s-card u-spot">
-            <span class="s-icon" aria-hidden="true">▤</span>
-            <h3>Baca dokumen resmi</h3>
-            <p>Rincian pemrosesan data, hak subjek data, dan ketentuan layanan dijelaskan terbuka dalam dokumen resmi Uangii.</p>
-            <a href="kebijakan-privasi.html">Buka Kebijakan Privasi ↗</a>
+            <span class="s-icon" aria-hidden="true">🗑️</span>
+            <h3>Hapus akun cloud</h3>
+            <p>Hapus akun dan data cloud dari aplikasi atau lewat email, tanpa harus menghapus catatan di HP.</p>
+            <a href="hapus-akun.html">Panduan hapus akun ↗</a>
           </article>
         </div>
       </section>
 
-      <section class="launch-cta launch-cta--compact" id="download" aria-labelledby="launchTitle">
-        <span id="early-access" class="launch-anchor" aria-hidden="true"></span>
-        <img class="launch-mark" src="assets/brand/uangii-mark.webp" width="96" height="96" alt="" loading="lazy" decoding="async">
-        <a class="launch-badge" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Uangii 1.3 sudah hadir di Google Play <span aria-hidden="true">↗</span></a>
-        <h2 id="launchTitle">
-          <span class="u-sr-only">Bikin keuanganmu lebih rapi, lebih tenang, dan lebih terarah.</span>
-          <span aria-hidden="true">Bikin keuanganmu<span class="launch-rotator" data-launch-rotator><span class="launch-word is-active">lebih rapi.</span><span class="launch-word">lebih tenang.</span><span class="launch-word">lebih terarah.</span></span></span>
-        </h2>
-        <p>Mulai pencatatan keuangan yang lebih tenang dan tetap berada dalam kendalimu.</p>
-        <div class="launch-actions">
-          <a class="btn btn-primary launch-store-link" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">
-            <svg class="launch-play-icon" viewBox="0 0 24 26" aria-hidden="true"><path d="M2 1.5 23 13 2 24.5Z"/></svg>
-            <span>Unduh di Google Play</span>
-          </a>
-          <a class="btn btn-ghost" href="kebijakan-privasi.html">Kebijakan Privasi <span aria-hidden="true">↗</span></a>
+      <section class="s-section s-mini-cta s-reveal" id="download">
+        <h2>Siap mencoba?</h2>
+        <p>Gratis di Google Play, tanpa wajib akun.</p>
+        <div class="u-actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh di Google Play ↗</a>
+          <a class="btn btn-ghost" href="kebijakan-privasi.html">Baca Kebijakan Privasi ↗</a>
         </div>
-        <span class="launch-note">Tersedia untuk Android · Offline-first · Emtitra Production</span>
       </section>
     </div>
   </main>
@@ -223,7 +238,6 @@
             <a href="fitur.html">Fitur lengkap</a>
             <a href="investasi.html">Investasi &amp; RDN</a>
             <a href="keluarga.html">Ruang Keluarga</a>
-            <a href="arsitektur.html">Arsitektur</a>
             <a href="privasi.html">Privasi &amp; Keamanan</a>
             <a href="app/">Uangii Web</a>
           </nav>

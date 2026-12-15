@@ -41,3 +41,8 @@
 .sc-dev strong { color: #f1f5ee; }
 .sc-copy { text-align: center; color: #a0ada4; font-size: .82rem; margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(192,225,201,.13); }
 @media (max-width: 760px) { .sc-foot { grid-template-columns: 1fr; } }
+
+/* Tambahan halaman Privasi */
+.s-tech { display: block; margin-top: .7rem; font-size: .8rem; color: #8b978f; }
+.s-mini-cta { text-align: center; }
+.s-mini-cta .u-actions { justify-content: center; }

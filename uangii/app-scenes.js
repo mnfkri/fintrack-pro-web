@@ -567,7 +567,7 @@
         <div class="uc-vchip uc-v1"><span>🔐</span><div><b>Biometrik &amp; PIN</b><small>Android Keyguard</small></div></div>
         <div class="uc-vchip uc-v2"><span>🔔</span><div><b>Catat dari Notifikasi</b><small>OTP &amp; PIN dibuang</small></div></div>
         <div class="uc-vchip uc-v3"><span>☁️</span><div><b>Drive AES-256-GCM</b><small>PBKDF2 · Sandi Brankas</small></div></div>
-        <div class="uc-vchip uc-v4"><span>🧼</span><div><b>PII Masking Fio</b><small>Konteks cloud terkendali</small></div></div>
+        <div class="uc-vchip uc-v4"><span>🧼</span><div><b>Fio menyaring identitas</b><small>Sebelum ke cloud</small></div></div>
       </div>`
   };
 
