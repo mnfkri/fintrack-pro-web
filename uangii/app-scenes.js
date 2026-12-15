@@ -108,22 +108,29 @@
     },
 
     toolsHub: {
-      label: 'Tools Uangii (7-in-1)',
+      label: 'Tools Uangii (8-in-1)',
       badge: 'TOOLS UANGII · V1.3',
-      description: 'Tujuh alat bantu keuangan harian di satu hub: Auto-Capture Notifikasi, Split Bill, Mode Trip & Event, Daftar Belanja Cerdas, Brankas Garansi, Kalkulator Zakat, dan Uangii Rewind.',
+      description: 'Delapan alat bantu dalam 3 kelompok: Catat dari Notifikasi, Split Bill, Daftar Belanja Cerdas, Mode Trip & Event, Brankas Struk & Garansi, Laporan Pajak (Coretax), Kalkulator Zakat, dan Uangii Rewind.',
       tab: 3,
       screen: 'Tools Uangii',
       accent: 'cyan',
-      chips: ['7 Alat Bantu Harian', '100% Lokal di HP'],
+      chips: ['8 Alat Bantu', '100% Lokal di HP'],
       art: 'tools',
       body: `
-        <div class="us-sub-head">Alat bantu keuangan harian</div>
+        <div class="us-sub-head">Harian &amp; Otomatisasi</div>
         ${card(`
           ${row('🔔', 't-mint', 'Catat dari Notifikasi', 'Tarik transaksi bank & e-wallet', '2 Baru', 'c-green')}
           ${row('👥', 't-mint', 'Split Bill & Patungan', 'Bagi tagihan & piutang teman')}
-          ${row('✈️', 't-cyan', 'Mode Trip & Event', 'Anggaran liburan & acara', '1 Aktif', 'c-cyan')}
           ${row('🛍️', 't-blue', 'Daftar Belanja Cerdas', 'Cek belanja vs Batas Aman', '4 Item', 'c-blue')}
+        `, 'us-inset us-compact-rows')}
+        <div class="us-sub-head">Perencanaan &amp; Arsip</div>
+        ${card(`
+          ${row('✈️', 't-cyan', 'Mode Trip & Event', 'Anggaran liburan & acara', '1 Aktif', 'c-cyan')}
           ${row('🛡️', 't-amber', 'Brankas Struk & Garansi', 'Simpan struk & masa garansi', '3 Struk', 'c-amber')}
+        `, 'us-inset us-compact-rows')}
+        <div class="us-sub-head">Pajak, Zakat &amp; Ringkasan</div>
+        ${card(`
+          ${row('🏛️', 't-blue', 'Laporan Pajak (Coretax)', 'Rekap SPT Tahunan OP')}
           ${row('🤲', 't-mint', 'Kalkulator Zakat', 'Zakat Mal & Penghasilan')}
           ${row('✨', 't-cyan', 'Uangii Rewind', 'Cerita bulanan siap bagikan', 'Baru', 'c-cyan')}
         `, 'us-inset us-compact-rows')}
@@ -509,7 +516,7 @@
   // Rich code-based vector/UI canvases replacing legacy static raster photos
   const canvases = {
     ecosystem: () => `
-      <div class="uc-canvas uc-ecosystem" role="img" aria-label="Diagram interaktif ekosistem Uangii v1.3: Dompet Multi-Mata Uang, Tools Uangii 7-in-1, Investasi dan RDN, Fio AI, serta Ruang Keluarga.">
+      <div class="uc-canvas uc-ecosystem" role="img" aria-label="Diagram interaktif ekosistem Uangii v1.3: Dompet Multi-Mata Uang, Tools Uangii 8-in-1, Investasi dan RDN, Fio AI, serta Ruang Keluarga.">
         <svg class="uc-links" viewBox="0 0 560 310" preserveAspectRatio="none" aria-hidden="true">
           <path class="uc-beam" d="M140 80 C210 80 220 155 280 155"/>
           <path class="uc-beam uc-beam--2" d="M140 230 C210 230 220 155 280 155"/>
@@ -522,8 +529,8 @@
           <small>IDR · USD · SGD · Batas Aman</small>
         </div>
         <div class="uc-node uc-n2">
-          <span class="uc-badge c-cyan">7 TOOLS HARIAN</span>
-          <strong>Notifikasi, Zakat, Rewind</strong>
+          <span class="uc-badge c-cyan">8 TOOLS UANGII</span>
+          <strong>Notifikasi, Pajak, Rewind</strong>
           <small>Split Bill · Trip · Garansi</small>
         </div>
         <div class="uc-core">
