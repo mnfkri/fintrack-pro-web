@@ -20,39 +20,41 @@
   <link rel="stylesheet" href="app-scenes.css">
   <script src="investasi.js" defer></script>
   <script src="app-scenes.js" defer></script>
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body class="investment-page">
   <div class="u-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <a class="i-skip" href="#investment-main">Langsung ke konten</a>
-  <header id="header">
-    <div class="wrap nav">
-      <a class="brand" href="index.html" aria-label="Uangii — kembali ke beranda">
-        <img src="assets/brand/uangii-icon.webp" width="38" height="38" alt="">
-        <span class="brand-name">uangii<span class="i-accent">.</span></span>
+  <header class="sc-header">
+    <div class="sc-wrap sc-bar">
+      <a class="sc-brand" href="index.html" aria-label="Uangii — Beranda">
+        <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
+        <span>uangii<b>.</b></span>
       </a>
-      <nav class="nav-links" aria-label="Navigasi utama">
-        <a class="nav-btn" href="fitur.html">Fitur &amp; Tools</a>
-        <a class="nav-btn active" href="investasi.html" aria-current="page">Investasi</a>
-        <a class="nav-btn" href="keluarga.html">Keluarga</a>
-        <a class="nav-btn" href="arsitektur.html">Arsitektur</a>
-        <a class="nav-btn" href="privasi.html">Privasi</a>
+      <nav class="sc-links" aria-label="Navigasi utama">
+        <a href="index.html#baru">Yang Baru</a>
+        <a href="fitur.html">Fitur</a>
+        <a href="investasi.html" aria-current="page">Investasi</a>
+        <a href="keluarga.html">Keluarga</a>
+        <a href="privasi.html">Privasi</a>
+        <a class="sc-hl" href="app/">Uangii Web</a>
       </nav>
-      <div class="nav-right">
-        <button type="button" class="u-motion" id="investmentMotion" aria-label="Jeda animasi" aria-pressed="false">Ⅱ</button>
-        <a class="btn btn-primary nav-app-btn" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh aplikasi ↗</a>
-        <button type="button" class="menu-toggle" id="investmentMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="investmentNav">☰</button>
+      <div class="sc-right">
+        <a class="sc-cta" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
+        <button type="button" class="sc-menu" id="scMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="scNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
       </div>
     </div>
-    <nav id="investmentNav" class="i-mobile-nav" aria-label="Menu ponsel" hidden>
+    <nav class="sc-mnav" id="scNav" aria-label="Menu seluler" hidden>
       <a href="index.html">Beranda</a>
-      <a href="fitur.html">Fitur &amp; Tools</a>
+      <a href="index.html#baru">Yang Baru</a>
+      <a href="fitur.html">Fitur</a>
+      <a href="investasi.html" aria-current="page">Investasi &amp; RDN</a>
       <a href="keluarga.html">Ruang Keluarga</a>
-      <a href="arsitektur.html">Komparasi Arsitektur</a>
-      <a href="privasi.html">Privasi &amp; Kriptografi</a>
-      <a href="#multi-aset">Dukungan multi-aset</a>
-      <a href="#rdn">Dompet RDN</a>
-      <a href="#return">Perhitungan return</a>
-      <a href="#performa">Realized gain &amp; dividen</a>
+      <a href="privasi.html">Privasi</a>
+      <a href="app/">Uangii Web (VIP)</a>
     </nav>
   </header>
 
@@ -61,7 +63,7 @@
       <a class="i-back" href="index.html">← Kembali ke Uangii</a>
       <section class="i-hero" aria-labelledby="investmentTitle">
         <div>
-          <span class="u-eyebrow"><i class="u-dot" aria-hidden="true"></i> BUILT FOR INVESTORS · V1.3</span>
+          <span class="u-eyebrow"><i class="u-dot" aria-hidden="true"></i> UNTUK INVESTOR · V1.3</span>
           <h1 id="investmentTitle">Portofolio investasi.<br><em>RDN yang terhubung.</em></h1>
           <p class="i-lead">Dari saham pertama sampai portofolio lintas aset. Pahami modal, kas investasi, dan hasil investasimu dalam satu alur yang utuh.</p>
           <p>Uangii menyatukan <strong>Portofolio Investasi &amp; RDN Terpadu</strong>: catat transaksi, pantau nilai aset secara privat di perangkat, dan bedakan Floating P/L dari hasil yang sudah direalisasikan.</p>
@@ -85,7 +87,7 @@
 
       <section class="i-section" id="multi-aset" aria-labelledby="assetsTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">01 / ONE PORTFOLIO. MANY POSSIBILITIES.</span>
+          <span class="u-eyebrow">01 / SATU PORTOFOLIO, BANYAK ASET</span>
           <h2 id="assetsTitle">Beragam aset.<br><em>Satu gambaran besar.</em></h2>
           <p>Bangun gambaran portofolio yang menyeluruh. Kelompokkan investasi berdasarkan instrumennya dan lihat komposisi aset dalam satu tempat.</p>
         </div>
@@ -99,7 +101,7 @@
 
       <section class="i-section" id="rdn" aria-labelledby="rdnTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">02 / CONNECTED CASH. CLEARER RECORDS.</span>
+          <span class="u-eyebrow">02 / KAS TERHUBUNG, CATATAN LEBIH JELAS</span>
           <h2 id="rdnTitle">Kas dan investasi,<br><em>bergerak bersama.</em></h2>
           <p>Hubungkan aset dengan dompet RDN yang sesuai. Saat transaksi pembelian atau penjualan dicatat di Uangii, saldo RDN terkait otomatis ikut berubah secara atomik.</p>
         </div>
@@ -113,7 +115,7 @@
 
       <section class="i-section" id="return" aria-labelledby="returnTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">03 / KNOW YOUR NUMBERS</span>
+          <span class="u-eyebrow">03 / KENALI ANGKAMU</span>
           <h2 id="returnTitle">Modal lebih jelas.<br><em>Return lebih terbaca.</em></h2>
           <p>Perhitungan presisi membantu melihat hubungan antara harga beli, nilai aset yang masih dimiliki, dan posisi keuntungan atau kerugiannya.</p>
         </div>
@@ -126,7 +128,7 @@
 
       <section class="i-section i-performance" id="performa" aria-labelledby="performanceTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">04 / BEYOND THE FLOATING NUMBERS</span>
+          <span class="u-eyebrow">04 / LEBIH DARI SEKADAR FLOATING</span>
           <h2 id="performanceTitle">Yang sudah terealisasi,<br><em>tercatat dengan pasti.</em></h2>
           <p>Floating P/L menceritakan posisi aset yang masih dipegang. Jendela <strong>ringkasan performa Realized Gain &amp; Dividen</strong> melengkapi ceritanya dengan hasil yang sudah tercatat dari penjualan dan dividen historis.</p>
           <button type="button" class="btn btn-primary" data-open-performance>Buka contoh ringkasan performa ↗</button>
@@ -175,25 +177,41 @@
     <button type="button" class="btn btn-primary" data-close-performance>Selesai</button>
   </dialog>
 
-  <footer>
-    <div class="wrap s-footer">
-      <div class="s-footer-top">
-        <a class="brand" href="index.html">
-          <img src="assets/brand/uangii-icon.webp" width="38" height="38" alt="">
-          <span class="brand-name">uangii<span class="i-accent">.</span></span>
-        </a>
-        <nav class="s-footer-links" aria-label="Halaman Uangii">
-          <a href="fitur.html">Fitur &amp; Tools</a>
-          <a href="investasi.html">Investasi</a>
-          <a href="keluarga.html">Keluarga</a>
-          <a href="arsitektur.html">Arsitektur</a>
-          <a href="privasi.html">Privasi</a>
-          <a href="kebijakan-privasi.html">Kebijakan Privasi</a>
-          <a href="ketentuan.html">Ketentuan</a>
-          <a href="hapus-akun.html">Hapus Akun</a>
-        </nav>
+  <footer class="sc-footer">
+    <div class="sc-wrap">
+      <div class="sc-foot">
+        <div>
+          <a class="sc-brand" href="index.html">
+            <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
+            <span>uangii<b>.</b></span>
+          </a>
+          <p>Catatan yang lebih rapi, keputusan yang lebih jernih.</p>
+          <a class="sc-dev" href="../">
+            <img src="assets/logo dev.jpg" alt="">
+            <span>Dibuat oleh <strong>Emtitra Production</strong></span>
+          </a>
+        </div>
+        <div>
+          <h4>Produk</h4>
+          <nav aria-label="Produk">
+            <a href="fitur.html">Fitur lengkap</a>
+            <a href="investasi.html">Investasi &amp; RDN</a>
+            <a href="keluarga.html">Ruang Keluarga</a>
+            <a href="privasi.html">Privasi &amp; Keamanan</a>
+            <a href="app/">Uangii Web</a>
+          </nav>
+        </div>
+        <div>
+          <h4>Bantuan</h4>
+          <nav aria-label="Bantuan">
+            <a href="kebijakan-privasi.html">Kebijakan Privasi</a>
+            <a href="ketentuan.html">Ketentuan Layanan</a>
+            <a href="hapus-akun.html">Hapus Akun &amp; Data</a>
+            <a href="mailto:uangii@fintrack.digital">uangii@fintrack.digital</a>
+          </nav>
+        </div>
       </div>
-      <p>© 2026 Uangii by Emtitra Production. Built with care. Designed for clarity.</p>
+      <div class="sc-copy">&copy; 2026 Uangii by Emtitra Production.</div>
     </div>
   </footer>
   <script src="launch.js" defer></script>

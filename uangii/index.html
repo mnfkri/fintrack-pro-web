@@ -18,6 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <script>
     // Tautan lama (#privacy, #terms) diarahkan ke halaman tersendiri.
@@ -37,33 +39,31 @@
     </div>
   </aside>
 
-  <header class="site">
-    <div class="wrap nav">
-      <a class="brand" href="./" aria-label="Uangii — Beranda">
+  <header class="sc-header">
+    <div class="sc-wrap sc-bar">
+      <a class="sc-brand" href="index.html" aria-label="Uangii — Beranda">
         <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
         <span>uangii<b>.</b></span>
       </a>
-      <nav class="nav-links" aria-label="Navigasi utama">
-        <a href="#baru">Yang Baru</a>
-        <a href="#tools">Tools</a>
-        <a href="#paket">Harga</a>
+      <nav class="sc-links" aria-label="Navigasi utama">
+        <a href="index.html#baru">Yang Baru</a>
         <a href="fitur.html">Fitur</a>
+        <a href="investasi.html">Investasi</a>
+        <a href="keluarga.html">Keluarga</a>
         <a href="privasi.html">Privasi</a>
-        <a class="hl" href="app/">Uangii Web</a>
+        <a class="sc-hl" href="app/">Uangii Web</a>
       </nav>
-      <div class="nav-right">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
-        <button type="button" class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav">
+      <div class="sc-right">
+        <a class="sc-cta" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
+        <button type="button" class="sc-menu" id="scMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="scNav">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
         </button>
       </div>
     </div>
-    <nav class="mobile-nav" id="mobileNav" aria-label="Menu seluler">
-      <a href="#baru">Yang Baru</a>
-      <a href="#tools">Tools</a>
-      <a href="#paket">Harga</a>
-      <a href="#faq">FAQ</a>
-      <a href="fitur.html">Fitur lengkap</a>
+    <nav class="sc-mnav" id="scNav" aria-label="Menu seluler" hidden>
+      <a href="index.html" aria-current="page">Beranda</a>
+      <a href="index.html#baru">Yang Baru</a>
+      <a href="fitur.html">Fitur</a>
       <a href="investasi.html">Investasi &amp; RDN</a>
       <a href="keluarga.html">Ruang Keluarga</a>
       <a href="privasi.html">Privasi</a>
@@ -452,16 +452,16 @@
     </div>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <div class="foot">
+  <footer class="sc-footer">
+    <div class="sc-wrap">
+      <div class="sc-foot">
         <div>
-          <a class="brand" href="./">
+          <a class="sc-brand" href="index.html">
             <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
             <span>uangii<b>.</b></span>
           </a>
           <p>Catatan yang lebih rapi, keputusan yang lebih jernih.</p>
-          <a class="dev" href="../">
+          <a class="sc-dev" href="../">
             <img src="assets/logo dev.jpg" alt="">
             <span>Dibuat oleh <strong>Emtitra Production</strong></span>
           </a>
@@ -472,7 +472,6 @@
             <a href="fitur.html">Fitur lengkap</a>
             <a href="investasi.html">Investasi &amp; RDN</a>
             <a href="keluarga.html">Ruang Keluarga</a>
-            <a href="arsitektur.html">Arsitektur</a>
             <a href="privasi.html">Privasi &amp; Keamanan</a>
             <a href="app/">Uangii Web</a>
           </nav>
@@ -487,22 +486,12 @@
           </nav>
         </div>
       </div>
-      <div class="copy">&copy; 2026 Uangii by Emtitra Production.</div>
+      <div class="sc-copy">&copy; 2026 Uangii by Emtitra Production.</div>
     </div>
   </footer>
 
   <script>
     (function () {
-      var btn = document.getElementById('menuBtn');
-      var nav = document.getElementById('mobileNav');
-      btn.addEventListener('click', function () {
-        var open = nav.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open);
-        btn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
-      });
-      nav.addEventListener('click', function (e) {
-        if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-      });
 
       var items = document.querySelectorAll('.reveal');
       if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }
