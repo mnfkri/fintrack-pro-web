@@ -102,7 +102,7 @@
         ${card(`
           ${row('🏦', 't-blue', 'Bank Demo Utama', 'Rekening · IDR', 'Rp 14.120.000')}
           ${row('💳', 't-cyan', 'Dompet Harian', 'E-Wallet · IDR', 'Rp 3.850.000')}
-          ${row('📈', 't-mint', 'Kas RDN Investasi', 'Sekuritas · Terpisah', 'Rp 10.480.000', 'c-green')}
+          ${row('📈', 't-mint', 'Kas Investasi & RDN', 'Catatan manual', 'Rp 10.480.000', 'c-green')}
         `, 'us-inset')}
       `
     },
@@ -222,7 +222,7 @@
     analytics: {
       label: 'Analitik Visual',
       badge: 'SANKEY · WATERFALL · RUNWAY',
-      description: 'Delapan sub-layar analitik mendalam: Sankey Cash Flow, Cash Flow Waterfall, Emergency Runway Gauge, Debt Payoff Mountain, Skor Kesehatan 50/30/20, Kalender Kas, dan Ekspor PDF/CSV.',
+      description: 'Delapan sub-layar analitik mendalam: Sankey Cash Flow, Cash Flow Waterfall, Emergency Runway Gauge, Skor Kesehatan 50/30/20, Kalender Kas, dan Ekspor PDF/CSV.',
       tab: 3,
       screen: 'Analisa Finansial',
       accent: 'blue',
@@ -272,11 +272,11 @@
     investments: {
       label: 'Investasi & RDN',
       badge: 'PORTOFOLIO MULTI-ASET',
-      description: 'Kelola Saham IHSG/Global, Reksa Dana, Kripto, dan Emas dalam satu tampilan. Saldo Kas RDN otomatis mengikuti transaksi beli/jual, lengkap dengan Average Cost, Floating P/L, Realized Gain, dan Dividen.',
+      description: 'Kelola Saham IHSG/Global, Reksa Dana, SBN, Kripto, dan Emas dalam satu tampilan. Saldo Kas Investasi & RDN (catatan manual) ikut menyesuaikan saat beli/jual dicatat, lengkap dengan Average Cost, Floating P/L, Realized Gain, dan Dividen.',
       tab: 1,
       screen: 'Investasi & RDN',
       accent: 'mint',
-      chips: ['4 Kelas Aset', 'RDN Terhubung'],
+      chips: ['5 Kelas Aset', 'Catatan Manual'],
       art: 'chart',
       body: `
         ${card(`
@@ -291,7 +291,7 @@
           <div class="us-legend"><span>● Saham 36%</span><span>● Emas 26%</span><span>● Reksadana 22%</span><span>● Kripto 16%</span></div>
         `, 'us-card-hero')}
         <div class="us-two-mini">
-          ${card('<small>Kas RDN</small><strong class="c-cyan">Rp 2.450.000</strong><small>Auto-sinkron</small>')}
+          ${card('<small>Kas Investasi &amp; RDN</small><strong class="c-cyan">Rp 2.450.000</strong><small>Dicatat manual</small>')}
           ${card('<small>Realized + Dividen</small><strong class="c-green">+Rp 1.750.000</strong><small>Historis tercatat</small>')}
         </div>
         ${card(`
@@ -305,7 +305,7 @@
     fio: {
       label: 'Fio AI Companion',
       badge: 'OFFLINE & GEMINI CLOUD',
-      description: 'Catat transaksi lewat teks atau suara, pindai struk belanja, atau tanyakan kondisi keuanganmu. Pilih mode bawaan 100% offline di perangkat atau Gemini Cloud dengan penyaringan PII.',
+      description: 'Catat transaksi lewat teks atau suara, pindai struk belanja, atau tanyakan kondisi keuanganmu. Pilih mode bawaan 100% offline di perangkat, atau Fio AI Cloud (Personal Pro) yang menyaring data identitas.',
       tab: 2,
       screen: 'Fio AI',
       accent: 'mint',
@@ -314,7 +314,7 @@
       body: `
         <div class="us-fio-modes">
           <span class="is-on">● Offline Lokal</span>
-          <span>✦ Gemini Cloud</span>
+          <span>✦ Fio AI Cloud</span>
         </div>
         <div class="us-chat-q">Beli kopi 28rb dan bensin 100rb pakai BCA</div>
         ${card(`
@@ -392,7 +392,7 @@
       tab: 0,
       screen: '',
       accent: 'cyan',
-      chips: ['Kas Bersama', 'Sinkron Realtime'],
+      chips: ['Kas Bersama', 'Sinkron Antarperangkat'],
       art: 'home',
       body: `
         ${scopeBar(true)}
