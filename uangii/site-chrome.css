@@ -1,0 +1,43 @@
+/* Header & footer bersama untuk semua halaman Uangii */
+.sc-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(8, 12, 11, .86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(192, 225, 201, .13);
+  font-family: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+.sc-header *, .sc-footer * { box-sizing: border-box; }
+.sc-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+.sc-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.sc-brand { display: flex; align-items: center; gap: .6rem; font-weight: 800; font-size: 1.2rem; letter-spacing: -.02em; color: #f1f5ee; text-decoration: none; }
+.sc-brand img { width: 36px; height: 36px; border-radius: 10px; display: block; }
+.sc-brand b { color: #b7f58a; }
+.sc-links { display: flex; gap: .25rem; }
+.sc-links a { padding: .5rem .8rem; border-radius: 999px; color: #a0ada4; font-weight: 600; font-size: .9rem; text-decoration: none; }
+.sc-links a:hover { color: #f1f5ee; background: rgba(255,255,255,.05); }
+.sc-links a[aria-current="page"] { color: #f1f5ee; background: rgba(255,255,255,.07); }
+.sc-links a.sc-hl { color: #b7f58a; }
+.sc-right { display: flex; align-items: center; gap: .5rem; }
+.sc-cta {
+  display: inline-flex; align-items: center; min-height: 42px; padding: .55rem 1.1rem; border-radius: 999px;
+  background: linear-gradient(120deg, #b7f58a, #5feb9b); color: #06210f !important; font-weight: 700; font-size: .88rem; text-decoration: none;
+}
+.sc-menu { display: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid rgba(192,225,201,.13); background: transparent; color: #f1f5ee; cursor: pointer; padding: 0; }
+.sc-menu svg { width: 20px; height: 20px; display: block; margin: auto; }
+.sc-mnav { border-top: 1px solid rgba(192,225,201,.13); padding: .5rem 1.25rem 1rem; }
+.sc-mnav[hidden] { display: none; }
+.sc-mnav a { display: block; padding: .8rem .25rem; border-bottom: 1px solid rgba(255,255,255,.05); font-weight: 600; color: #f1f5ee; text-decoration: none; }
+.sc-mnav a[aria-current="page"] { color: #b7f58a; }
+@media (max-width: 900px) { .sc-links { display: none; } .sc-menu { display: block; } }
+@media (max-width: 420px) { .sc-cta { display: none; } }
+
+.sc-footer { border-top: 1px solid rgba(192,225,201,.13); padding: 44px 0 28px; margin-top: 40px; font-size: .9rem; color: #f1f5ee; font-family: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.sc-foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+.sc-foot p { color: #a0ada4; margin: .7rem 0 0; max-width: 340px; }
+.sc-foot h4 { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: #a0ada4; margin: 0 0 .8rem; }
+.sc-foot nav a { display: block; padding: .3rem 0; color: #d6ddd8; text-decoration: none; }
+.sc-foot nav a:hover { color: #b7f58a; }
+.sc-dev { display: inline-flex; align-items: center; gap: .55rem; margin-top: 1rem; color: #a0ada4; text-decoration: none; }
+.sc-dev img { width: 26px; height: 26px; border-radius: 7px; }
+.sc-dev strong { color: #f1f5ee; }
+.sc-copy { text-align: center; color: #a0ada4; font-size: .82rem; margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(192,225,201,.13); }
+@media (max-width: 760px) { .sc-foot { grid-template-columns: 1fr; } }

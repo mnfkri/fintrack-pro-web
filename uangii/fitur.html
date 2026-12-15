@@ -20,38 +20,43 @@
   <link rel="stylesheet" href="app-scenes.css">
   <script src="subpages.js" defer></script>
   <script src="app-scenes.js" defer></script>
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body class="u-subpage">
   <div class="u-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <a class="s-skip" href="#page-main">Langsung ke konten</a>
   <div class="s-progress" aria-hidden="true"></div>
-  <header id="header">
-    <div class="wrap nav">
-      <a class="brand" href="index.html" aria-label="Uangii — beranda">
-        <img src="assets/brand/uangii-icon.webp" width="38" height="38" alt="">
-        <span class="brand-name">uangii<span class="s-accent">.</span></span>
+  <header class="sc-header">
+    <div class="sc-wrap sc-bar">
+      <a class="sc-brand" href="index.html" aria-label="Uangii — Beranda">
+        <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
+        <span>uangii<b>.</b></span>
       </a>
-      <nav class="nav-links" aria-label="Navigasi utama">
-        <a class="nav-btn active" href="fitur.html" aria-current="page">Fitur &amp; Tools</a>
-        <a class="nav-btn" href="investasi.html">Investasi</a>
-        <a class="nav-btn" href="keluarga.html">Keluarga</a>
-        <a class="nav-btn" href="arsitektur.html">Arsitektur</a>
-        <a class="nav-btn" href="privasi.html">Privasi</a>
+      <nav class="sc-links" aria-label="Navigasi utama">
+        <a href="index.html#baru">Yang Baru</a>
+        <a href="fitur.html" aria-current="page">Fitur</a>
+        <a href="investasi.html">Investasi</a>
+        <a href="keluarga.html">Keluarga</a>
+        <a href="privasi.html">Privasi</a>
+        <a class="sc-hl" href="app/">Uangii Web</a>
       </nav>
-      <div class="nav-right">
-        <button type="button" class="u-motion" id="pageMotion" aria-label="Jeda animasi" aria-pressed="false">Ⅱ</button>
-        <a class="btn btn-primary nav-app-btn" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh aplikasi ↗</a>
-        <button type="button" class="menu-toggle" id="pageMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="pageNav">☰</button>
+      <div class="sc-right">
+        <a class="sc-cta" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
+        <button type="button" class="sc-menu" id="scMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="scNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
       </div>
     </div>
-    <nav class="s-mobile-nav" id="pageNav" aria-label="Menu ponsel" hidden>
+    <nav class="sc-mnav" id="scNav" aria-label="Menu seluler" hidden>
       <a href="index.html">Beranda</a>
-      <a href="fitur.html" aria-current="page">Fitur &amp; Tools</a>
-      <a href="investasi.html">Investasi</a>
+      <a href="index.html#baru">Yang Baru</a>
+      <a href="fitur.html" aria-current="page">Fitur</a>
+      <a href="investasi.html">Investasi &amp; RDN</a>
       <a href="keluarga.html">Ruang Keluarga</a>
-      <a href="arsitektur.html">Arsitektur</a>
       <a href="privasi.html">Privasi</a>
-      <a href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh aplikasi ↗</a>
+      <a href="arsitektur.html">Arsitektur</a>
+      <a href="app/">Uangii Web (VIP)</a>
     </nav>
   </header>
 
@@ -66,7 +71,7 @@
           <p class="s-lead">Fitur yang membantu mengurus uang secara utuh, tanpa mengambil alih harimu.</p>
           <p>Dompet, kartu kredit, utang, investasi, 8 Tools Uangii, analitik visual, Fio AI, dan Ruang Keluarga—semuanya tersusun rapi dan offline-first.</p>
           <div class="u-actions">
-            <a class="btn btn-primary" href="#jelajahi">Jelajahi 12 layar ↓</a>
+            <a class="btn btn-primary" href="#tools">Lihat 8 Tools ↓</a>
             <a class="btn btn-ghost" href="index.html#baru">Yang baru di 1.3 ↗</a>
           </div>
         </div>
@@ -77,35 +82,14 @@
       </section>
 
       <nav class="s-anchor-nav" aria-label="Bagian fitur">
-        <a href="#jelajahi">01 / Tur 12 layar</a>
-        <a href="#tools">02 / 8 Tools Uangii</a>
-        <a href="#fitur-lengkap">03 / Katalog v1.3</a>
-        <a href="#laporan">04 / Laporan &amp; Cadangan</a>
+        <a href="#tools">01 / 8 Tools Uangii</a>
+        <a href="#fitur-lengkap">02 / Semua fitur</a>
+        <a href="index.html#paket">03 / Harga</a>
         <a href="keluarga.html">Ruang Keluarga ↗</a>
       </nav>
 
-      <!-- INTERACTIVE 12-SCREEN TOUR -->
-      <section class="s-section us-tour" id="jelajahi" data-app-tour="personal toolsHub autoCapture rewind analytics investments fio transactions zakat family members exchange" aria-labelledby="jelajahi-title">
-        <div class="us-tour-layout">
-          <div class="us-tour-copy">
-            <span class="u-eyebrow">JELAJAHI FITUR</span>
-            <h2 id="jelajahi-title">Lihat setiap layar dalam konteks.</h2>
-            <p class="us-example">Pilih salah satu dari 12 layar untuk melihat rekonstruksi UI Uangii 1.3 secara detail.</p>
-            <div class="us-tour-controls" data-tour-controls role="group" aria-label="Pilih tampilan aplikasi" hidden></div>
-            <div class="us-tour-summary" data-tour-summary aria-live="polite" aria-atomic="true">
-              <small>ILUSTRASI TAMPILAN</small>
-              <h3>Kenali Uangii</h3>
-              <p>Pilih layar untuk melihat contoh fitur.</p>
-            </div>
-          </div>
-          <div class="us-tour-view">
-            <div data-tour-view><p class="us-example">Lihat <a class="u-story-link" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra">halaman Uangii di Google Play ↗</a>.</p></div>
-            <p class="us-art-note">Ilustrasi direkonstruksi dari kode UI Uangii 1.3 · Data demo</p>
-          </div>
-        </div>
-      </section>
-
       <!-- 8 TOOLS UANGII -->
+      <span id="jelajahi" aria-hidden="true"></span><span id="laporan" aria-hidden="true"></span>
       <section class="s-section" id="tools">
         <div class="s-heading s-reveal">
           <span class="u-eyebrow">HUB TOOLS UANGII · V1.3</span>
@@ -276,25 +260,6 @@
         </div>
       </section>
 
-      <!-- ECOSYSTEM VISUAL SECTION -->
-      <section class="s-section s-two-col" id="laporan">
-        <div class="s-reveal">
-          <div data-app-canvas="ecosystem"></div>
-        </div>
-        <div class="s-copy s-reveal">
-          <span class="u-eyebrow">SEMUA SALING TERHUBUNG</span>
-          <h3>Dari transaksi kecil,<br>ke cerita keuangan yang utuh.</h3>
-          <p>Catatan harian, 8 Tools praktis, analitik visual, dan cadangan terenkripsi melengkapi satu sama lain tanpa memaksamu meninggalkan kendali atas datamu.</p>
-          <ul>
-            <li>Pencatatan pribadi, Tools Uangii, dan cadangan lokal tersedia <strong>Gratis</strong>.</li>
-            <li><strong>Personal Pro</strong> membuka Fio AI Cloud, Audit AI Eksekutif, dan harga investasi otomatis.</li>
-            <li><strong>Family VIP</strong> menambahkan sinkronisasi Ruang Keluarga hingga 4 akun.</li>
-            <li>Semua harga resmi dan pengelolaan langganan berjalan transparan lewat Google Play.</li>
-          </ul>
-          <a class="u-story-link" href="arsitektur.html">Lihat arsitektur penyimpanan data ↗</a>
-        </div>
-      </section>
-
       <section class="launch-cta launch-cta--compact" id="download" aria-labelledby="launchTitle">
         <span id="early-access" class="launch-anchor" aria-hidden="true"></span>
         <img class="launch-mark" src="assets/brand/uangii-mark.webp" width="96" height="96" alt="" loading="lazy" decoding="async">
@@ -309,32 +274,49 @@
             <svg class="launch-play-icon" viewBox="0 0 24 26" aria-hidden="true"><path d="M2 1.5 23 13 2 24.5Z"/></svg>
             <span>Unduh di Google Play</span>
           </a>
-          <a class="btn btn-ghost" href="#jelajahi">Jelajahi 12 layar <span aria-hidden="true">↑</span></a>
+          <a class="btn btn-ghost" href="index.html#paket">Lihat harga <span aria-hidden="true">↗</span></a>
         </div>
         <span class="launch-note">Tersedia untuk Android · Offline-first · Emtitra Production</span>
       </section>
     </div>
   </main>
 
-  <footer>
-    <div class="wrap s-footer">
-      <div class="s-footer-top">
-        <a class="brand" href="index.html">
-          <img src="assets/brand/uangii-icon.webp" width="38" height="38" alt="">
-          <span class="brand-name">uangii<span class="s-accent">.</span></span>
-        </a>
-        <nav class="s-footer-links" aria-label="Halaman Uangii">
-          <a href="fitur.html">Fitur &amp; Tools</a>
-          <a href="investasi.html">Investasi</a>
-          <a href="keluarga.html">Keluarga</a>
-          <a href="arsitektur.html">Arsitektur</a>
-          <a href="privasi.html">Privasi</a>
-          <a href="kebijakan-privasi.html">Kebijakan Privasi</a>
-          <a href="ketentuan.html">Ketentuan</a>
-          <a href="hapus-akun.html">Hapus Akun</a>
-        </nav>
+  <footer class="sc-footer">
+    <div class="sc-wrap">
+      <div class="sc-foot">
+        <div>
+          <a class="sc-brand" href="index.html">
+            <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
+            <span>uangii<b>.</b></span>
+          </a>
+          <p>Catatan yang lebih rapi, keputusan yang lebih jernih.</p>
+          <a class="sc-dev" href="../">
+            <img src="assets/logo dev.jpg" alt="">
+            <span>Dibuat oleh <strong>Emtitra Production</strong></span>
+          </a>
+        </div>
+        <div>
+          <h4>Produk</h4>
+          <nav aria-label="Produk">
+            <a href="fitur.html">Fitur lengkap</a>
+            <a href="investasi.html">Investasi &amp; RDN</a>
+            <a href="keluarga.html">Ruang Keluarga</a>
+            <a href="arsitektur.html">Arsitektur</a>
+            <a href="privasi.html">Privasi &amp; Keamanan</a>
+            <a href="app/">Uangii Web</a>
+          </nav>
+        </div>
+        <div>
+          <h4>Bantuan</h4>
+          <nav aria-label="Bantuan">
+            <a href="kebijakan-privasi.html">Kebijakan Privasi</a>
+            <a href="ketentuan.html">Ketentuan Layanan</a>
+            <a href="hapus-akun.html">Hapus Akun &amp; Data</a>
+            <a href="mailto:uangii@fintrack.digital">uangii@fintrack.digital</a>
+          </nav>
+        </div>
       </div>
-      <p>© 2026 Uangii by Emtitra Production. Built with care. Designed for clarity.</p>
+      <div class="sc-copy">&copy; 2026 Uangii by Emtitra Production.</div>
     </div>
   </footer>
   <script src="launch.js" defer></script>
