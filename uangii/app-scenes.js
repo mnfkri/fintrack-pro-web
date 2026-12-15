@@ -2,7 +2,7 @@
   'use strict';
 
   /**
-   * Uangii v1.2.7 Code-Faithful Illustration Engine
+   * Uangii v1.3 Code-Faithful Illustration Engine
    * Reconstructed directly from Uangii Android Jetpack Compose UI & iOS 18 OLED Dark design tokens
    * (Color.kt, UangiiNotchedBottomBar.kt, DashboardScreen.kt, PracticalToolsHubScreen.kt,
    *  AnalysisScreen.kt, InvestmentsScreen.kt, AdvisorChatScreen.kt, UangiiRewindScreen.kt,
@@ -109,7 +109,7 @@
 
     toolsHub: {
       label: 'Tools Uangii (7-in-1)',
-      badge: 'TOOLS UANGII · V1.2.7',
+      badge: 'TOOLS UANGII · V1.3',
       description: 'Tujuh alat bantu keuangan harian di satu hub: Auto-Capture Notifikasi, Split Bill, Mode Trip & Event, Daftar Belanja Cerdas, Brankas Garansi, Kalkulator Zakat, dan Uangii Rewind.',
       tab: 3,
       screen: 'Tools Uangii',
@@ -496,7 +496,7 @@
             <div class="us-status"><span>09:41</span><span class="us-status-ic">5G ▮▮▮ 🔋</span></div>
             <div class="us-appbar">
               ${s.screen
-                ? `<span class="us-back-ic">‹</span><strong>${s.screen}</strong><span class="us-ver-chip">v1.2.7</span>`
+                ? `<span class="us-back-ic">‹</span><strong>${s.screen}</strong><span class="us-ver-chip">v1.3</span>`
                 : `<img src="assets/brand/uangii-icon.webp" width="24" height="24" alt=""><strong>uangii<em class="c-green">.</em></strong><span class="us-quick">✦ Fio Cepat</span>`}
             </div>
             <div class="us-screen-body">${s.body}</div>
@@ -509,7 +509,7 @@
   // Rich code-based vector/UI canvases replacing legacy static raster photos
   const canvases = {
     ecosystem: () => `
-      <div class="uc-canvas uc-ecosystem" role="img" aria-label="Diagram interaktif ekosistem Uangii v1.2.7: Dompet Multi-Mata Uang, Tools Uangii 7-in-1, Investasi dan RDN, Fio AI, serta Ruang Keluarga.">
+      <div class="uc-canvas uc-ecosystem" role="img" aria-label="Diagram interaktif ekosistem Uangii v1.3: Dompet Multi-Mata Uang, Tools Uangii 7-in-1, Investasi dan RDN, Fio AI, serta Ruang Keluarga.">
         <svg class="uc-links" viewBox="0 0 560 310" preserveAspectRatio="none" aria-hidden="true">
           <path class="uc-beam" d="M140 80 C210 80 220 155 280 155"/>
           <path class="uc-beam uc-beam--2" d="M140 230 C210 230 220 155 280 155"/>
@@ -529,7 +529,7 @@
         <div class="uc-core">
           <div class="uc-core-ring"></div>
           <img src="assets/brand/uangii-icon.webp" width="44" height="44" alt="">
-          <strong>Uangii 1.2.7</strong>
+          <strong>Uangii 1.3</strong>
           <small>SQLCipher Core</small>
         </div>
         <div class="uc-node uc-n3">
