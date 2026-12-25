@@ -10,15 +10,20 @@
    * Purely illustrative demo data — zero personal user data or static raster screenshots.
    */
 
+  const en = document.documentElement.lang === 'en';
+  const tr = (id, text) => (en ? text : id);
+  // Halaman Indonesia ada di folder id/, jadi alamat aset dihitung dari lokasi script ini.
+  const base = document.currentScript.src.replace(/[^/]*$/, '');
+
   const scopeBar = (isFamily) => `
     <div class="us-scope" aria-hidden="true">
       <span class="${!isFamily ? 'is-on' : ''}">
         <svg viewBox="0 0 16 16" class="us-ico"><rect x="2.2" y="2.2" width="11.6" height="11.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="6.6" r="1.9" fill="currentColor"/><path d="M4.8 12c.7-1.7 5.7-1.7 6.4 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-        Pribadi
+        ${tr('Pribadi', 'Personal')}
       </span>
       <span class="${isFamily ? 'is-on is-family' : ''}">
         <svg viewBox="0 0 16 16" class="us-ico"><path d="M2.5 7.4 8 2.8l5.5 4.6v5.8H2.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M6.4 13.2V9.4h3.2v3.8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
-        Keluarga
+        ${tr('Keluarga', 'Family')}
       </span>
     </div>`;
 
@@ -47,12 +52,12 @@
         <svg class="us-notch-bg" viewBox="0 0 280 54" preserveAspectRatio="none">
           <path d="M0 12 Q0 2 10 2 L98 2 C110 2 114 26 140 26 C166 26 170 2 182 2 L270 2 Q280 2 280 12 L280 54 L0 54 Z"/>
         </svg>
-        <div class="us-notch-fab" title="Catat Cepat">
+        <div class="us-notch-fab" title="${tr('Catat Cepat', 'Quick Entry')}">
           <svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
         </div>
         <div class="us-nav-grid">
-          ${item(0, 'Beranda', '<rect x="3" y="3" width="6" height="6" rx="1.6" fill="currentColor"/><rect x="11" y="3" width="6" height="6" rx="1.6" fill="currentColor" opacity=".7"/><rect x="3" y="11" width="6" height="6" rx="1.6" fill="currentColor" opacity=".7"/><rect x="11" y="11" width="6" height="6" rx="1.6" fill="currentColor" opacity=".45"/>')}
-          ${item(1, 'Investasi', '<path d="M3 14.5 7.6 9.8 11 12.6 16.8 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 5.5h3.8v3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>')}
+          ${item(0, tr('Beranda', 'Dashboard'), '<rect x="3" y="3" width="6" height="6" rx="1.6" fill="currentColor"/><rect x="11" y="3" width="6" height="6" rx="1.6" fill="currentColor" opacity=".7"/><rect x="3" y="11" width="6" height="6" rx="1.6" fill="currentColor" opacity=".7"/><rect x="11" y="11" width="6" height="6" rx="1.6" fill="currentColor" opacity=".45"/>')}
+          ${item(1, tr('Investasi', 'Invest'), '<path d="M3 14.5 7.6 9.8 11 12.6 16.8 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 5.5h3.8v3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>')}
           <span class="us-nav-spacer"></span>
           ${item(2, 'Fio', '<path d="M10 2.6 11.9 7.8 17.2 9.6 11.9 11.4 10 16.8 8.1 11.4 2.8 9.6 8.1 7.8Z" fill="currentColor"/>')}
           ${item(3, 'Menu', '<rect x="3" y="4" width="6" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="11" y="4" width="6" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="11" width="6" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="11" y="11" width="6" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/>')}
@@ -480,11 +485,83 @@
     shield: '<path d="M38 12 62 21v18c0 16-10 26-24 31C24 65 14 55 14 39V21Z"/><path class="us-object-mark" d="m28 40 7 7 14-15"/>'
   };
 
+  // Teks Inggris untuk layar yang tampil di situs.
+  if (en) {
+    Object.assign(scenes.family, {
+      label: 'Family Dashboard',
+      badge: 'FAMILY SPACE · VIP',
+      description: 'Keep household books apart from your personal wallets. Deposit family cash, follow shared cash flow, and sync across devices with up to 4 members.',
+      chips: ['Shared Cash', 'Synced Across Devices'],
+      body: `
+        ${scopeBar(true)}
+        <div class="us-sync-line"><span class="us-live-dot"></span> Synced · Demo Family Space</div>
+        ${card(`
+          <small>Household Cash Balance</small>
+          <strong class="us-hero-num">Rp 4.850.000</strong>
+          <div class="us-draft-actions">
+            <span class="us-btn-ok">+ Deposit</span>
+            <span class="us-btn-no">Manage Space</span>
+          </div>
+        `, 'us-card-cyan')}
+        ${card(`
+          <div class="us-inout">
+            <div><small>Deposits</small><b class="c-green">+Rp 6.500.000</b></div>
+            <div><small>Household</small><b class="c-red">−Rp 1.650.000</b></div>
+          </div>
+        `)}
+        ${card(`
+          ${row('🏠', 't-cyan', 'Monthly Deposit', 'Demo Host · Cash Transfer', '+Rp 3.500.000', 'c-green')}
+          ${row('🛒', 't-amber', 'Monthly Groceries', 'Member · House Cash', '−Rp 840.000', 'c-red')}
+        `, 'us-inset')}
+      `
+    });
+    Object.assign(scenes.members, {
+      label: 'Members & Privacy',
+      badge: '1 HOST + 3 MEMBERS',
+      description: 'Invite members by QR or code, set Adult or Child roles with a gentle weekly limit alert, and choose how each personal wallet is shared: PRIVATE, SUMMARY, or FULL.',
+      screen: 'Family Space',
+      chips: ['Up to 4 Accounts', 'PRIVATE / SUMMARY / FULL'],
+      body: `
+        ${card(`
+          <div class="us-card-head"><strong>Members · 3/4</strong>${pill('+ Invite by QR', 'p-cyan')}</div>
+          ${row('👑', 't-mint', 'Fikri (Host)', 'Manager · Family VIP', 'Host', 'c-green')}
+          ${row('🧑', 't-cyan', 'Nia', 'Adult Member', 'Adult', 'c-cyan')}
+          ${row('🎒', 't-amber', 'Raka', 'Child Role · Weekly Alert', 'Child', 'c-amber')}
+        `, 'us-inset')}
+        <div class="us-sec-lbl"><span>Wallet Sharing</span><em>Per wallet</em></div>
+        ${card(`
+          ${row('🔒', 't-red', 'Personal Savings', 'Hidden from other members', 'PRIVATE')}
+          ${row('📊', 't-amber', 'Salary Account', 'Balance summary only', 'SUMMARY', 'c-amber')}
+          ${row('🤝', 't-mint', 'House Cash', 'Full shared details', 'FULL', 'c-green')}
+        `, 'us-inset')}
+      `
+    });
+    Object.assign(scenes.transactions, {
+      label: 'Transactions & Receipts',
+      description: 'Ledger-based records with filters for date, category, and wallet, plus instant search. Includes a receipt scanner and a place for warranty photos.',
+      screen: 'Transactions',
+      chips: ['Detailed Filters', 'Scan Receipts'],
+      body: `
+        <div class="us-search-mock">🔍 Search merchant, note, amount…</div>
+        <div class="us-chip-strip">
+          <span class="is-on">This Cycle</span><span>Expense</span><span>Transfer</span>
+        </div>
+        <div class="us-sec-lbl"><span>Today</span><em>Net −Rp 181.000</em></div>
+        ${card(`
+          ${row('🍜', 't-amber', 'Lunch', 'Food · Demo Bank', '−Rp 48.000', 'c-red')}
+          ${row('🛵', 't-blue', 'Ride Hailing', 'Transport · E-Wallet', '−Rp 33.000', 'c-red')}
+          ${row('⚡', 't-red', 'Electricity', 'Bills · Demo Bank', '−Rp 100.000', 'c-red')}
+          ${row('🔄', 't-cyan', 'Emergency Fund', 'Wallet Transfer', 'Rp 1.500.000', 'c-cyan')}
+        `, 'us-inset')}
+      `
+    });
+  }
+
   function renderPhoneStage(key, compact = false) {
     const s = scenes[key];
     if (!s) return '';
     return `
-      <div class="us-stage us-tone-${s.accent} ${compact ? 'us-stage--compact' : ''}" role="img" aria-label="Ilustrasi layar ${s.label} Uangii. ${s.description}">
+      <div class="us-stage us-tone-${s.accent} ${compact ? 'us-stage--compact' : ''}" role="img" aria-label="${tr('Ilustrasi layar', 'Illustration of the Uangii screen:')} ${s.label}. ${s.description}">
         <div class="us-orbit" aria-hidden="true"></div>
         <div class="us-orbit us-orbit--2" aria-hidden="true"></div>
         ${compact ? '' : `
@@ -504,7 +581,7 @@
             <div class="us-appbar">
               ${s.screen
                 ? `<span class="us-back-ic">‹</span><strong>${s.screen}</strong><span class="us-ver-chip">v1.3</span>`
-                : `<img src="assets/brand/uangii-icon.webp" width="24" height="24" alt=""><strong>uangii<em class="c-green">.</em></strong><span class="us-quick">✦ Fio Cepat</span>`}
+                : `<img src="${base}assets/brand/uangii-icon.webp" width="24" height="24" alt=""><strong>uangii<em class="c-green">.</em></strong><span class="us-quick">✦ ${tr('Fio Cepat', 'Quick Fio')}</span>`}
             </div>
             <div class="us-screen-body">${s.body}</div>
             ${bottomBar(s.tab)}
@@ -535,7 +612,7 @@
         </div>
         <div class="uc-core">
           <div class="uc-core-ring"></div>
-          <img src="assets/brand/uangii-icon.webp" width="44" height="44" alt="">
+          <img src="${base}assets/brand/uangii-icon.webp" width="44" height="44" alt="">
           <strong>Uangii 1.3</strong>
           <small>SQLCipher Core</small>
         </div>
@@ -552,7 +629,7 @@
       </div>`,
 
     vault: () => `
-      <div class="uc-canvas uc-vault" role="img" aria-label="Ilustrasi arsitektur keamanan berlapis Uangii: BiometricPrompt, SQLCipher AES-256 lokal, Filter Notifikasi Ephemeral, dan Cadangan Drive AES-256-GCM.">
+      <div class="uc-canvas uc-vault" role="img" aria-label="${tr('Ilustrasi keamanan berlapis Uangii: BiometricPrompt, SQLCipher AES-256 di perangkat, Catat dari Notifikasi, dan cadangan Drive AES-256-GCM.', 'Illustration of the layers of security in Uangii: BiometricPrompt, on-device SQLCipher AES-256, Notification Capture, and AES-256-GCM Drive backups.')}">
         <div class="uc-radar"><i></i><i></i><i></i></div>
         <div class="uc-vault-core">
           <svg viewBox="0 0 64 64" class="uc-shield-svg" aria-hidden="true">
@@ -562,12 +639,12 @@
             <circle cx="32" cy="36" r="2" fill="#30D158"/>
           </svg>
           <strong>SQLCipher AES-256</strong>
-          <small>Keystore Perangkat</small>
+          <small>${tr('Keystore Perangkat', 'Device Keystore')}</small>
         </div>
-        <div class="uc-vchip uc-v1"><span>🔐</span><div><b>Biometrik &amp; PIN</b><small>Android Keyguard</small></div></div>
-        <div class="uc-vchip uc-v2"><span>🔔</span><div><b>Catat dari Notifikasi</b><small>OTP &amp; PIN dibuang</small></div></div>
-        <div class="uc-vchip uc-v3"><span>☁️</span><div><b>Drive AES-256-GCM</b><small>PBKDF2 · Sandi Brankas</small></div></div>
-        <div class="uc-vchip uc-v4"><span>🧼</span><div><b>Fio menyaring identitas</b><small>Sebelum ke cloud</small></div></div>
+        <div class="uc-vchip uc-v1"><span>🔐</span><div><b>${tr('Biometrik &amp; PIN', 'Biometrics &amp; PIN')}</b><small>Android Keyguard</small></div></div>
+        <div class="uc-vchip uc-v2"><span>🔔</span><div><b>${tr('Catat dari Notifikasi', 'Notification Capture')}</b><small>${tr('OTP &amp; PIN dibuang', 'OTPs &amp; PINs discarded')}</small></div></div>
+        <div class="uc-vchip uc-v3"><span>☁️</span><div><b>Drive AES-256-GCM</b><small>${tr('PBKDF2 · Sandi Brankas', 'PBKDF2 · Vault password')}</small></div></div>
+        <div class="uc-vchip uc-v4"><span>✦</span><div><b>${tr('Fio Cloud opsional', 'Optional Fio Cloud')}</b><small>${tr('Mati sampai kamu setuju', 'Off until you agree')}</small></div></div>
       </div>`
   };
 

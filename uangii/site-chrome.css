@@ -17,6 +17,10 @@
 .sc-links a[aria-current="page"] { color: #f1f5ee; background: rgba(255,255,255,.07); }
 .sc-links a.sc-hl { color: #b7f58a; }
 .sc-right { display: flex; align-items: center; gap: .5rem; }
+.sc-lang { display: flex; padding: 3px; border-radius: 999px; border: 1px solid rgba(192,225,201,.13); }
+.sc-lang a { display: grid; place-items: center; min-width: 38px; min-height: 36px; border-radius: 999px; color: #a0ada4; font-weight: 700; font-size: .8rem; text-decoration: none; }
+.sc-lang a:hover { color: #f1f5ee; }
+.sc-lang a[aria-current="true"] { background: rgba(183,245,138,.14); color: #b7f58a; }
 .sc-cta {
   display: inline-flex; align-items: center; min-height: 42px; padding: .55rem 1.1rem; border-radius: 999px;
   background: linear-gradient(120deg, #b7f58a, #5feb9b); color: #06210f !important; font-weight: 700; font-size: .88rem; text-decoration: none;
@@ -42,7 +46,16 @@
 .sc-copy { text-align: center; color: #a0ada4; font-size: .82rem; margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(192,225,201,.13); }
 @media (max-width: 760px) { .sc-foot { grid-template-columns: 1fr; } }
 
+/* Catatan terjemahan di dokumen legal */
+.legal-note { padding: 14px 18px; border: 1px solid rgba(183,245,138,.25); border-radius: 14px; background: rgba(183,245,138,.05); }
+.legal-note a { color: #b7f58a; }
+
 /* Tambahan halaman Privasi */
 .s-tech { display: block; margin-top: .7rem; font-size: .8rem; color: #8b978f; }
 .s-mini-cta { text-align: center; }
 .s-mini-cta .u-actions { justify-content: center; }
+
+/* Screenshot aplikasi (data contoh) di halaman dalam */
+.app-shot { width: 300px; max-width: 100%; margin: 0 auto; padding: 9px; border-radius: 40px; background: #1a1d1c; border: 1px solid #333836; box-shadow: 0 30px 80px -20px rgba(0,0,0,.8); }
+.app-shot img { display: block; width: 100%; height: auto; aspect-ratio: auto; border-radius: 31px; animation: none; background: #000; }
+@media (min-width: 1000px) { #tools .tools-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
