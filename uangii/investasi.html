@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Investasi &amp; RDN — Uangii</title>
-  <meta name="description" content="Kenali fitur investasi Uangii: portofolio multi-aset (Saham IHSG/Global, Reksa Dana, SBN, Kripto, Emas), pencatatan Kas Investasi &amp; RDN, harga otomatis harian (Pro), Average Cost, Floating P/L, realized profit, dan dividen historis.">
+  <title>Investments &amp; RDN — Uangii</title>
+  <meta name="description" content="Investment features in Uangii: a multi-asset portfolio (Indonesian and global stocks, mutual funds, government bonds, crypto, gold), Investment Cash &amp; RDN records, daily automatic prices (Pro), Average Cost, Floating P/L, realized profit, and past dividends.">
   <meta name="theme-color" content="#080c0b">
   <link rel="icon" href="assets/brand/favicon.png">
   <link rel="canonical" href="https://fintrack.digital/uangii/investasi.html">
-  <meta property="og:image" content="https://fintrack.digital/uangii/assets/brand/uangii-social.jpg">
+  <link rel="alternate" hreflang="en" href="https://fintrack.digital/uangii/investasi.html">
+  <link rel="alternate" hreflang="id" href="https://fintrack.digital/uangii/id/investasi.html">
+  <link rel="alternate" hreflang="x-default" href="https://fintrack.digital/uangii/investasi.html">
+  <meta property="og:image" content="https://fintrack.digital/uangii/assets/brand/uangii-social-139-en.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,157 +27,158 @@
 </head>
 <body class="investment-page">
   <div class="u-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-  <a class="i-skip" href="#investment-main">Langsung ke konten</a>
+  <a class="i-skip" href="#investment-main">Skip to content</a>
   <header class="sc-header">
     <div class="sc-wrap sc-bar">
-      <a class="sc-brand" href="index.html" aria-label="Uangii — Beranda">
+      <a class="sc-brand" href="index.html" aria-label="Uangii — Home">
         <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
         <span>uangii<b>.</b></span>
       </a>
-      <nav class="sc-links" aria-label="Navigasi utama">
-        <a href="index.html#baru">Yang Baru</a>
-        <a href="fitur.html">Fitur</a>
-        <a href="investasi.html" aria-current="page">Investasi</a>
-        <a href="keluarga.html">Keluarga</a>
-        <a href="privasi.html">Privasi</a>
+      <nav class="sc-links" aria-label="Main navigation">
+        <a href="index.html#baru">What's New</a>
+        <a href="fitur.html">Features</a>
+        <a href="investasi.html" aria-current="page">Investments</a>
+        <a href="keluarga.html">Family</a>
+        <a href="privasi.html">Privacy</a>
         <a class="sc-hl" href="app/">Uangii Web</a>
       </nav>
       <div class="sc-right">
-        <a class="sc-cta" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
-        <button type="button" class="sc-menu" id="scMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="scNav">
+        <div class="sc-lang" role="group" aria-label="Language"><a href="investasi.html" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a><a href="id/investasi.html" lang="id" hreflang="id" aria-label="Bahasa Indonesia">ID</a></div>
+        <a class="sc-cta" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Get it free</a>
+        <button type="button" class="sc-menu" id="scMenu" aria-label="Open menu" aria-expanded="false" aria-controls="scNav">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
         </button>
       </div>
     </div>
-    <nav class="sc-mnav" id="scNav" aria-label="Menu seluler" hidden>
-      <a href="index.html">Beranda</a>
-      <a href="index.html#baru">Yang Baru</a>
-      <a href="fitur.html">Fitur</a>
-      <a href="investasi.html" aria-current="page">Investasi &amp; RDN</a>
-      <a href="keluarga.html">Ruang Keluarga</a>
-      <a href="privasi.html">Privasi</a>
+    <nav class="sc-mnav" id="scNav" aria-label="Mobile menu" hidden>
+      <a href="index.html">Home</a>
+      <a href="index.html#baru">What's New</a>
+      <a href="fitur.html">Features</a>
+      <a href="investasi.html" aria-current="page">Investments &amp; RDN</a>
+      <a href="keluarga.html">Family Space</a>
+      <a href="privasi.html">Privacy</a>
       <a href="app/">Uangii Web (VIP)</a>
     </nav>
   </header>
 
   <main id="investment-main">
     <div class="wrap">
-      <a class="i-back" href="index.html">← Kembali ke Uangii</a>
+      <a class="i-back" href="index.html">← Back to Uangii</a>
       <section class="i-hero" aria-labelledby="investmentTitle">
         <div>
-          <span class="u-eyebrow"><i class="u-dot" aria-hidden="true"></i> UNTUK INVESTOR</span>
-          <h1 id="investmentTitle">Semua investasi.<br><em>Satu catatan rapi.</em></h1>
-          <p class="i-lead">Dari saham pertama sampai portofolio lintas aset. Pahami modal, kas investasi, dan hasil investasimu dalam satu alur yang utuh.</p>
-          <p>Catat transaksi investasimu sendiri di Uangii, pantau nilai aset secara privat di perangkat, dan bedakan Floating P/L dari hasil yang sudah direalisasikan.</p>
+          <span class="u-eyebrow"><i class="u-dot" aria-hidden="true"></i> FOR INVESTORS</span>
+          <h1 id="investmentTitle">Every investment.<br><em>One tidy record.</em></h1>
+          <p class="i-lead">From your first stock to a portfolio across asset types. Understand your capital, investment cash, and results in one flow.</p>
+          <p>Record your own investment transactions in Uangii, follow their value privately on your phone, and tell Floating P/L apart from results you've already realized.</p>
           <div class="u-actions">
-            <a class="btn btn-primary" href="#multi-aset">Kenali fiturnya ↓</a>
-            <button type="button" class="btn btn-ghost" data-open-performance>Lihat contoh performa ↗</button>
+            <a class="btn btn-primary" href="#multi-aset">See the features ↓</a>
+            <button type="button" class="btn btn-ghost" data-open-performance>See a performance example ↗</button>
           </div>
         </div>
         <div class="us-mount">
-          <div class="app-shot"><img src="assets/app/investasi.webp" width="440" height="844" decoding="async" alt="Daftar Aset Investasi dengan data contoh: nilai total Rp 20.533.393 dari reksadana, emas, saham, dan kripto."></div>
-          <p class="us-art-note">Tampilan aplikasi versi 1.3.9 · Data contoh</p>
+          <div class="app-shot"><img src="assets/app/en-investments.webp" width="540" height="890" decoding="async" alt="Investment Portfolio with sample data: a total value of Rp 20.533.393 across mutual funds, gold, stocks, and crypto."></div>
+          <p class="us-art-note">App screen from version 1.3.9 · Sample data</p>
         </div>
       </section>
 
-      <nav class="i-section-nav" aria-label="Bagian fitur investasi">
-        <a href="#multi-aset">01 / Multi-aset</a>
-        <a href="#rdn">02 / Kas Investasi &amp; RDN</a>
-        <a href="#return">03 / Return otomatis</a>
-        <a href="#performa">04 / Realized &amp; dividen</a>
+      <nav class="i-section-nav" aria-label="Investment feature sections">
+        <a href="#multi-aset">01 / Multi-asset</a>
+        <a href="#rdn">02 / Investment Cash &amp; RDN</a>
+        <a href="#return">03 / Automatic returns</a>
+        <a href="#performa">04 / Realized &amp; dividends</a>
       </nav>
 
       <section class="i-section" id="multi-aset" aria-labelledby="assetsTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">01 / SATU PORTOFOLIO, BANYAK ASET</span>
-          <h2 id="assetsTitle">Beragam aset.<br><em>Satu gambaran besar.</em></h2>
-          <p>Bangun gambaran portofolio yang menyeluruh. Kelompokkan investasi berdasarkan instrumennya dan lihat komposisi aset dalam satu tempat.</p>
+          <span class="u-eyebrow">01 / ONE PORTFOLIO, MANY ASSETS</span>
+          <h2 id="assetsTitle">Different assets.<br><em>One big picture.</em></h2>
+          <p>Build a complete view of your portfolio. Group investments by type and see your asset mix in one place.</p>
         </div>
         <div class="i-asset-grid" data-stagger>
-          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">↗</span><h3>Saham</h3><p>Catat kepemilikan saham pasar Indonesia <strong>(IHSG)</strong> maupun <strong>Global</strong> dengan perhitungan lot dan rata-rata modal.</p></article>
-          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">◒</span><h3>Reksadana</h3><p>Pantau unit penyertaan dan nilai reksa dana sebagai bagian dari keseluruhan alokasi asetmu.</p></article>
-          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">▤</span><h3>Obligasi / SBN</h3><p>Catat SBN ritel atau obligasi lain beserta nilai pokoknya, sebagai bagian dari alokasi aset.</p></article>
-          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">◇</span><h3>Kripto</h3><p>Satukan catatan jumlah unit desimal, modal beli, dan valuasi aset kripto dengan instrumen lainnya.</p></article>
-          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">▱</span><h3>Logam Mulia</h3><p>Masukkan <strong>emas</strong> (gramasi dan nilai beli) agar alokasi aset lindung nilai terbaca lengkap.</p></article>
+          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">↗</span><h3>Stocks</h3><p>Record <strong>Indonesian (IHSG)</strong> and <strong>global</strong> stocks, with lots and average cost worked out for you.</p></article>
+          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">◒</span><h3>Mutual funds</h3><p>Follow your fund units and value as part of your overall allocation.</p></article>
+          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">▤</span><h3>Bonds</h3><p>Record Indonesian retail government bonds (SBN) or other bonds with their principal, as part of your allocation.</p></article>
+          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">◇</span><h3>Crypto</h3><p>Keep decimal units, cost, and value of crypto alongside your other assets.</p></article>
+          <article class="u-spot"><span class="i-asset-icon" aria-hidden="true">▱</span><h3>Precious metals</h3><p>Add <strong>gold</strong> (weight and purchase value) so your allocation is complete.</p></article>
         </div>
       </section>
 
       <section class="i-section" id="rdn" aria-labelledby="rdnTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">02 / KAS INVESTASI, CATATAN LEBIH JELAS</span>
-          <h2 id="rdnTitle">Kas dan investasi,<br><em>bergerak bersama.</em></h2>
-          <p>Buat dompet <strong>Kas Investasi &amp; RDN</strong> berisi saldo yang kamu catat sendiri. Setiap kali kamu mencatat beli atau jual di Uangii, saldo catatan itu ikut menyesuaikan.</p>
+          <span class="u-eyebrow">02 / INVESTMENT CASH, CLEARER RECORDS</span>
+          <h2 id="rdnTitle">Cash and investments,<br><em>moving together.</em></h2>
+          <p>Create an <strong>Investment Cash &amp; RDN</strong> wallet with a balance you record yourself. (RDN is the cash account Indonesian investors use with a broker.) Each time you record a buy or sell in Uangii, that recorded balance adjusts too.</p>
         </div>
         <div class="i-rdn-flow" data-stagger>
-          <article class="u-spot"><span class="i-step">01</span><h3>Pilih dompet</h3><p>Pilih dompet Kas Investasi &amp; RDN sebagai sumber atau tujuan dana saat mencatat transaksi, terpisah dari kas belanja harian.</p></article>
-          <article class="u-spot"><span class="i-step">02</span><h3>Catat pembelian</h3><p>Saldo catatanmu <strong>ikut berkurang</strong> saat kamu mencatat beli, tanpa input dua kali. Beli rutin? Jadwalkan lewat <strong>Transaksi berulang</strong>.</p></article>
-          <article class="u-spot"><span class="i-step">03</span><h3>Catat penjualan</h3><p>Hasil penjualan yang kamu catat <strong>menambah saldo catatan</strong>, sementara Realized Gain langsung terhitung terpisah.</p></article>
+          <article class="u-spot"><span class="i-step">01</span><h3>Pick a wallet</h3><p>Use your Investment Cash &amp; RDN wallet as the source or destination when recording, separate from everyday cash.</p></article>
+          <article class="u-spot"><span class="i-step">02</span><h3>Record a buy</h3><p>Your recorded balance <strong>goes down</strong> when you record a buy, with no double entry. Buying regularly? Schedule it with <strong>Recurring transactions</strong>.</p></article>
+          <article class="u-spot"><span class="i-step">03</span><h3>Record a sell</h3><p>The proceeds you record <strong>add to your recorded balance</strong>, while the realized gain is worked out separately.</p></article>
         </div>
-        <p class="i-note"><strong>Penting:</strong> Uangii tidak terhubung ke RDN, sekuritas, atau bank. Saldo di Uangii hanya catatan; cocokkan sesekali dengan aplikasi sekuritasmu.</p>
+        <p class="i-note"><strong>Important:</strong> Uangii is not connected to your RDN, broker, or bank. Balances in Uangii are only records; compare them with your broker's app from time to time.</p>
       </section>
 
       <section class="i-section" id="return" aria-labelledby="returnTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">03 / KENALI ANGKAMU</span>
-          <h2 id="returnTitle">Modal lebih jelas.<br><em>Return lebih terbaca.</em></h2>
-          <p>Perhitungan presisi membantu melihat hubungan antara harga beli, nilai aset yang masih dimiliki, dan posisi keuntungan atau kerugiannya.</p>
+          <span class="u-eyebrow">03 / KNOW YOUR NUMBERS</span>
+          <h2 id="returnTitle">Clearer cost.<br><em>Easier-to-read returns.</em></h2>
+          <p>Precise calculations show how your purchase price, the value of what you still hold, and your profit or loss relate.</p>
         </div>
         <div class="i-return-grid" data-stagger>
-          <article class="u-spot"><span class="i-step">AVG</span><h3>Average Cost</h3><p>Rata-rata harga beli dihitung otomatis dari riwayat pembelian yang dicatat.</p></article>
-          <article class="u-spot"><span class="i-step">P/L</span><h3>Floating Profit/Loss</h3><p>Lihat keuntungan atau kerugian yang <strong>belum direalisasikan</strong> dari aset yang masih dipegang.</p></article>
-          <article class="u-spot"><span class="i-step">VALUE</span><h3>Nilai pasar terkini</h3><p>Pantau nilai portofolio berdasarkan jumlah unit yang dimiliki dan harga terbaru: diisi sendiri, atau otomatis sekali sehari untuk Personal Pro ke atas.</p></article>
+          <article class="u-spot"><span class="i-step">AVG</span><h3>Average Cost</h3><p>Your average purchase price is worked out from the buys you've recorded.</p></article>
+          <article class="u-spot"><span class="i-step">P/L</span><h3>Floating Profit/Loss</h3><p>See <strong>unrealized</strong> profit or loss on the assets you still hold.</p></article>
+          <article class="u-spot"><span class="i-step">VALUE</span><h3>Latest market value</h3><p>Follow your portfolio's value from the units you hold and the latest price: entered by you, or updated automatically once a day with Personal Pro and above.</p></article>
         </div>
       </section>
 
       <section class="i-section i-performance" id="performa" aria-labelledby="performanceTitle">
         <div class="i-heading">
-          <span class="u-eyebrow">04 / LEBIH DARI SEKADAR FLOATING</span>
-          <h2 id="performanceTitle">Yang sudah terealisasi,<br><em>tercatat dengan pasti.</em></h2>
-          <p>Floating P/L menceritakan posisi aset yang masih dipegang. Jendela <strong>ringkasan performa Realized Gain &amp; Dividen</strong> melengkapi ceritanya dengan hasil yang sudah tercatat dari penjualan dan dividen historis.</p>
-          <button type="button" class="btn btn-primary" data-open-performance>Buka contoh ringkasan performa ↗</button>
+          <span class="u-eyebrow">04 / MORE THAN FLOATING</span>
+          <h2 id="performanceTitle">What you've realized,<br><em>properly recorded.</em></h2>
+          <p>Floating P/L covers the assets you still hold. The <strong>Realized Gain &amp; Dividend summary</strong> completes the picture with recorded results from sales and past dividends.</p>
+          <button type="button" class="btn btn-primary" data-open-performance>Open the sample summary ↗</button>
         </div>
         <div class="i-performance-card u-spot">
-          <span class="u-eyebrow">APA YANG DITAMPILKAN?</span>
-          <div><span class="i-asset-icon" aria-hidden="true">↗</span><h3>Realized Profit</h3><p>Akumulasi laba/rugi yang sudah direalisasikan dari transaksi jual, dibedakan dari Floating P/L.</p></div>
-          <div><span class="i-asset-icon" aria-hidden="true">＋</span><h3>Dividen historis</h3><p>Total perolehan dividen yang telah dicatat sepanjang riwayat investasi dalam ringkasan yang sama.</p></div>
+          <span class="u-eyebrow">WHAT DOES IT SHOW?</span>
+          <div><span class="i-asset-icon" aria-hidden="true">↗</span><h3>Realized Profit</h3><p>Total profit or loss realized from sales, kept apart from Floating P/L.</p></div>
+          <div><span class="i-asset-icon" aria-hidden="true">＋</span><h3>Past dividends</h3><p>All dividends recorded over your investment history, in the same summary.</p></div>
         </div>
       </section>
 
       <section class="launch-cta launch-cta--compact" id="download" aria-labelledby="launchTitle">
         <span id="early-access" class="launch-anchor" aria-hidden="true"></span>
         <img class="launch-mark" src="assets/brand/uangii-mark.webp" width="96" height="96" alt="" loading="lazy" decoding="async">
-        <a class="launch-badge" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Uangii ada di Google Play <span aria-hidden="true">↗</span></a>
+        <a class="launch-badge" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Uangii is on Google Play <span aria-hidden="true">↗</span></a>
         <h2 id="launchTitle">
-          <span class="u-sr-only">Bikin keuanganmu lebih rapi, lebih tenang, dan lebih terarah.</span>
-          <span aria-hidden="true">Bikin keuanganmu<span class="launch-rotator" data-launch-rotator><span class="launch-word is-active">lebih rapi.</span><span class="launch-word">lebih tenang.</span><span class="launch-word">lebih terarah.</span></span></span>
+          <span class="u-sr-only">Make your money tidier, calmer, and more focused.</span>
+          <span aria-hidden="true">Make your money<span class="launch-rotator" data-launch-rotator><span class="launch-word is-active">tidier.</span><span class="launch-word">calmer.</span><span class="launch-word">more focused.</span></span></span>
         </h2>
-        <p>Catat pengeluaran, catat investasimu, dan rapikan rencana keuanganmu bersama Uangii di Android.</p>
+        <p>Record your spending and investments, and tidy up your money plans with Uangii on Android.</p>
         <div class="launch-actions">
           <a class="btn btn-primary launch-store-link" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">
             <svg class="launch-play-icon" viewBox="0 0 24 26" aria-hidden="true"><path d="M2 1.5 23 13 2 24.5Z"/></svg>
-            <span>Unduh di Google Play</span>
+            <span>Get it on Google Play</span>
           </a>
-          <a class="btn btn-ghost" href="fitur.html">Lihat fitur lainnya <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="fitur.html">See other features <span aria-hidden="true">↗</span></a>
         </div>
-        <span class="launch-note">Tersedia untuk Android · Offline-first · Bukan penasihat investasi berlisensi</span>
+        <span class="launch-note">Available for Android · Offline-first · Not a licensed investment adviser</span>
       </section>
     </div>
   </main>
 
   <dialog id="performanceDialog" class="i-dialog" aria-labelledby="dialogTitle">
     <div class="i-dialog-head">
-      <span class="u-eyebrow">CONTOH TAMPILAN · DATA ILUSTRASI</span>
-      <button type="button" class="i-close" aria-label="Tutup ringkasan performa" data-close-performance>×</button>
+      <span class="u-eyebrow">SAMPLE VIEW · ILLUSTRATIVE DATA</span>
+      <button type="button" class="i-close" aria-label="Close performance summary" data-close-performance>×</button>
     </div>
-    <h2 id="dialogTitle">Ringkasan performa</h2>
-    <p>Laba terealisasi dan perolehan dividen sepanjang riwayat investasi.</p>
+    <h2 id="dialogTitle">Performance summary</h2>
+    <p>Realized profit and dividends over your investment history.</p>
     <dl>
-      <div><dt>Realized Profit <span>Dari transaksi penjualan</span></dt><dd>+Rp 1.500.000</dd></div>
-      <div><dt>Dividen historis <span>Total dividen yang dicatat</span></dt><dd>Rp 250.000</dd></div>
-      <div class="i-dialog-total"><dt>Realized Profit + Dividen</dt><dd>+Rp 1.750.000</dd></div>
+      <div><dt>Realized Profit <span>From sales</span></dt><dd>+Rp 1.500.000</dd></div>
+      <div><dt>Past dividends <span>Total dividends recorded</span></dt><dd>Rp 250.000</dd></div>
+      <div class="i-dialog-total"><dt>Realized Profit + Dividends</dt><dd>+Rp 1.750.000</dd></div>
     </dl>
-    <p class="i-note">Contoh ilustrasi isi jendela performa. Floating P/L ditampilkan terpisah karena nilainya belum direalisasikan.</p>
-    <button type="button" class="btn btn-primary" data-close-performance>Selesai</button>
+    <p class="i-note">An illustration of the performance window. Floating P/L is shown separately because it hasn't been realized.</p>
+    <button type="button" class="btn btn-primary" data-close-performance>Done</button>
   </dialog>
 
   <footer class="sc-footer">
@@ -185,28 +189,28 @@
             <img src="assets/brand/uangii-icon.webp" width="36" height="36" alt="">
             <span>uangii<b>.</b></span>
           </a>
-          <p>Catatan yang lebih rapi, keputusan yang lebih jernih.</p>
+          <p>Tidier records, clearer decisions.</p>
           <a class="sc-dev" href="../">
             <img src="assets/logo dev.jpg" alt="">
-            <span>Dibuat oleh <strong>Emtitra Production</strong></span>
+            <span>Made by <strong>Emtitra Production</strong></span>
           </a>
         </div>
         <div>
-          <h4>Produk</h4>
-          <nav aria-label="Produk">
-            <a href="fitur.html">Fitur lengkap</a>
-            <a href="investasi.html">Investasi &amp; RDN</a>
-            <a href="keluarga.html">Ruang Keluarga</a>
-            <a href="privasi.html">Privasi &amp; Keamanan</a>
+          <h4>Product</h4>
+          <nav aria-label="Product">
+            <a href="fitur.html">All features</a>
+            <a href="investasi.html">Investments &amp; RDN</a>
+            <a href="keluarga.html">Family Space</a>
+            <a href="privasi.html">Privacy &amp; Security</a>
             <a href="app/">Uangii Web</a>
           </nav>
         </div>
         <div>
-          <h4>Bantuan</h4>
-          <nav aria-label="Bantuan">
-            <a href="kebijakan-privasi.html">Kebijakan Privasi</a>
-            <a href="ketentuan.html">Ketentuan Layanan</a>
-            <a href="hapus-akun.html">Hapus Akun &amp; Data</a>
+          <h4>Help</h4>
+          <nav aria-label="Help">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="delete-account.html">Delete Account &amp; Data</a>
             <a href="mailto:uangii@fintrack.digital">uangii@fintrack.digital</a>
           </nav>
         </div>

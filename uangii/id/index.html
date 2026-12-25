@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uangii — Hari ini aman belanja berapa?</title>
+  <meta name="description" content="Aplikasi catat keuangan Android yang menghitung batas aman belanjamu tiap hari. Versi 1.3.9: tampilan baru, lima widget gratis, Daftar Belanja Cerdas, dan Uangii Rewind.">
+  <meta name="theme-color" content="#080c0b">
+  <meta property="og:title" content="Hari ini aman belanja berapa? — Uangii">
+  <meta property="og:description" content="Dompet, utang, kartu kredit, dan investasi dalam satu aplikasi Android yang offline-first dan terenkripsi.">
+  <meta property="og:image" content="https://fintrack.digital/uangii/assets/brand/uangii-social-139.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/brand/favicon.png">
+  <link rel="canonical" href="https://fintrack.digital/uangii/id/">
+  <link rel="alternate" hreflang="en" href="https://fintrack.digital/uangii/">
+  <link rel="alternate" hreflang="id" href="https://fintrack.digital/uangii/id/">
+  <link rel="alternate" hreflang="x-default" href="https://fintrack.digital/uangii/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../landing.css">
+  <link rel="stylesheet" href="../site-chrome.css">
+  <script src="../site-chrome.js" defer></script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <script>
+    // Tautan lama (#privacy, #terms) diarahkan ke halaman tersendiri.
+    (function () {
+      var moved = { "#privacy": "../kebijakan-privasi.html", "#terms": "../ketentuan.html" };
+      if (moved[location.hash]) location.replace(moved[location.hash]);
+    })();
+  </script>
+</head>
+
+<body>
+  <aside class="topbar" aria-label="Pembaruan terbaru">
+    <div class="wrap">
+      <strong>UANGII 1.3.9</strong>
+      <span>Tampilan baru dan lima widget gratis.</span>
+      <a href="#baru">Lihat yang baru →</a>
+    </div>
+  </aside>
+
+  <header class="sc-header">
+    <div class="sc-wrap sc-bar">
+      <a class="sc-brand" href="index.html" aria-label="Uangii — Beranda">
+        <img src="../assets/brand/uangii-icon.webp" width="36" height="36" alt="">
+        <span>uangii<b>.</b></span>
+      </a>
+      <nav class="sc-links" aria-label="Navigasi utama">
+        <a href="index.html#baru">Yang Baru</a>
+        <a href="fitur.html">Fitur</a>
+        <a href="investasi.html">Investasi</a>
+        <a href="keluarga.html">Keluarga</a>
+        <a href="privasi.html">Privasi</a>
+        <a class="sc-hl" href="../app/">Uangii Web</a>
+      </nav>
+      <div class="sc-right">
+        <div class="sc-lang" role="group" aria-label="Bahasa"><a href="../index.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="index.html" lang="id" hreflang="id" aria-label="Bahasa Indonesia" aria-current="true">ID</a></div>
+        <a class="sc-cta" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
+        <button type="button" class="sc-menu" id="scMenu" aria-label="Buka menu" aria-expanded="false" aria-controls="scNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="sc-mnav" id="scNav" aria-label="Menu seluler" hidden>
+      <a href="index.html" aria-current="page">Beranda</a>
+      <a href="index.html#baru">Yang Baru</a>
+      <a href="fitur.html">Fitur</a>
+      <a href="investasi.html">Investasi &amp; RDN</a>
+      <a href="keluarga.html">Ruang Keluarga</a>
+      <a href="privasi.html">Privasi</a>
+      <a href="../app/">Uangii Web (VIP)</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="section-home">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <span class="eyebrow"><i aria-hidden="true"></i> Uangii 1.3.9 · Android</span>
+          <h1>Hari ini aman belanja <em>berapa?</em></h1>
+          <p class="lead">Uangii menghitungnya dari catatanmu, setelah menyisihkan tagihan dan cicilan yang jatuh tempo. Dompet, utang, dan investasi ada di satu tempat.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M2 1.5 23 13 2 24.5Z"/></svg>
+              Unduh di Google Play
+            </a>
+            <a class="btn btn-ghost" href="#baru">Lihat yang baru</a>
+          </div>
+          <div class="hero-note">
+            <span>Gratis, tanpa wajib akun</span>
+            <span>Bisa dipakai offline</span>
+            <span>Tidak terhubung ke rekening</span>
+            <span>Database terenkripsi</span>
+          </div>
+        </div>
+
+        <div class="hero-art reveal">
+          <div class="phone phone--shot">
+            <div class="phone-screen">
+              <div class="ph-status" aria-hidden="true"><span>9:41</span></div>
+              <img src="../assets/app/beranda.webp" width="440" height="844" decoding="async" alt="Beranda Uangii dengan data contoh: kekayaan bersih Rp 42.448.393 dan batas aman harian sisa Rp 122.000 dari Rp 150.000.">
+            </div>
+          </div>
+          <p class="demo-note demo-note--hero">Tampilan aplikasi dengan data contoh.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- YANG BARU -->
+    <section id="baru">
+      <span id="fitur" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Baru di versi 1.3.9</span>
+          <h2>Tampilan baru, <em>lebih tenang.</em></h2>
+          <p class="lead">Setiap layar dirapikan: satu angka utama, lebih sedikit tulisan, dan kategori yang mudah dikenali dari gambarnya.</p>
+        </div>
+
+        <div class="widgets reveal">
+          <div class="widgets-copy">
+            <span class="eyebrow">Gratis untuk semua akun</span>
+            <h3>Lima widget di layar utama.</h3>
+            <p>Tahu batas belanja hari ini tanpa membuka aplikasi.</p>
+            <ul>
+              <li><b>Uang Aman Harian</b> dan <b>Uang Aman dan Saldo</b></li>
+              <li><b>Perlu Dibayar</b>: tagihan, cicilan, dan kartu kredit terdekat</li>
+              <li><b>Daftar Belanja</b>: centang langsung dari layar utama</li>
+              <li><b>Catat Cepat</b>: catat sekali ketuk</li>
+            </ul>
+          </div>
+          <div class="widgets-art" role="img" aria-label="Contoh widget Uangii: aman hari ini Rp 125.000, tiga tagihan yang perlu dibayar, daftar belanja, dan tombol Catat Cepat.">
+            <div class="w-col" aria-hidden="true">
+              <div class="w-card">
+                <div class="w-top"><img src="../assets/app/ikon-dompet.webp" width="44" height="44" alt="" loading="lazy"><span><small>Aman hari ini</small><strong>Rp 125.000</strong></span><small>14 hari lagi</small></div>
+                <div class="w-bar"><i></i></div>
+                <div class="w-btns"><span class="on">+ Catat</span><span>✦ Tanya Fio</span></div>
+              </div>
+              <div class="w-card w-quick"><span><i class="c-red">−</i>Keluar</span><span><i class="c-green">+</i>Masuk</span><span><i>ϟ</i>Cepat</span><span><i>✦</i>Fio</span></div>
+            </div>
+            <div class="w-col" aria-hidden="true">
+              <div class="w-card">
+                <div class="w-row w-head"><small>Perlu dibayar</small><small>Rp 2.905.000</small></div>
+                <div class="w-row"><img src="../assets/app/ikon-listrik.webp" width="28" height="28" alt="" loading="lazy"><span><b>Listrik</b><small class="c-red">Lewat 2 hari</small></span><b>Rp 385.000</b></div>
+                <div class="w-row"><img src="../assets/app/ikon-kartu.webp" width="28" height="28" alt="" loading="lazy"><span><b>Kartu kredit</b><small>Besok</small></span><b>Rp 1.250.000</b></div>
+                <div class="w-row"><img src="../assets/app/ikon-rumah.webp" width="28" height="28" alt="" loading="lazy"><span><b>Kost</b><small>1 Januari</small></span><b>Rp 950.000</b></div>
+              </div>
+              <div class="w-card">
+                <div class="w-row w-shop"><img src="../assets/app/ikon-belanja.webp" width="34" height="34" alt="" loading="lazy"><span><b>Daftar belanja</b><small>Rp 102.000</small></span><em>Catat</em></div>
+                <div class="w-row w-check on"><i></i><span><b>Beras 5 kg</b></span><small>78.000</small></div>
+                <div class="w-row w-check"><i></i><span><b>Ayam</b></span><small>36.000</small></div>
+                <div class="w-row w-check on"><i></i><span><b>Telur</b></span><small>24.000</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="new-grid">
+          <article class="new-card reveal">
+            <div class="new-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+            <h3>Catat Cepat</h3>
+            <p>Ketik atau ucapkan “matcha 28rb tunai”. Nominal, dompet, dan kategorinya terisi sendiri; kamu tinggal cek lalu simpan.</p>
+          </article>
+          <article class="new-card reveal">
+            <div class="new-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h15l-1.8 8.5a2 2 0 0 1-2 1.5H9.3a2 2 0 0 1-2-1.6L5 4H2.5"/><circle cx="10" cy="20.5" r="1"/><circle cx="17" cy="20.5" r="1"/></svg></div>
+            <h3>Cek dulu, baru bayar</h3>
+            <p>Daftar Belanja Cerdas menampilkan total barang yang dicentang di sebelah sisa batas hari ini, lalu mencatat semuanya sekaligus.</p>
+          </article>
+          <article class="new-card reveal">
+            <div class="new-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></div>
+            <h3>Investasi rutin</h3>
+            <p>Jadwalkan catatan beli rutin. Pembelian investasi tampil sebagai investasi, bukan pengeluaran.</p>
+          </article>
+          <article class="new-card reveal">
+            <div class="new-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L19 8.3l-3.8 3.4 1.1 5L12 14.2 7.7 16.7l1.1-5L5 8.3l5.1-.7z"/></svg></div>
+            <h3>Uangii Rewind baru</h3>
+            <p>Cerita bulananmu dalam lima bab: transaksi, investasi, analisa, skor, dan ringkasan. Nominal rupiah tidak ikut di gambarnya.</p>
+          </article>
+          <article class="new-card reveal">
+            <div class="new-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8.5a5 5 0 0 1 0 7M9.5 6a9 9 0 0 1 0 12M13 3.5a13 13 0 0 1 0 17"/></svg></div>
+            <h3>Cek saldo e-money</h3>
+            <p>Tempelkan kartu ke HP yang punya NFC. Untuk beberapa jenis kartu, saldonya perlu diisi sendiri.</p>
+          </article>
+          <article class="new-card reveal">
+            <div class="new-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h14v-4M9 7.5h6"/></svg></div>
+            <h3>Panduan bergambar</h3>
+            <p>Penjelasan singkat untuk tiap fitur, dan pengguna baru dipandu sampai catatan pertamanya tersimpan.</p>
+          </article>
+        </div>
+
+        <div class="also reveal">
+          <span>Juga ada:</span>
+          <span class="chip">Target Lunas utang</span>
+          <span class="chip">Sisa limit kartu kredit di Beranda</span>
+          <span class="chip">Harga investasi otomatis <span class="tag">PRO</span></span>
+          <span class="chip">Pusat Notifikasi</span>
+          <span class="chip">Kalender hari tanpa belanja</span>
+          <a class="chip chip--link" href="fitur.html">Semua fitur →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN APLIKASI -->
+    <section class="screens" id="tampilan">
+      <span id="product-tour" aria-hidden="true"></span>
+      <span id="interactive-studio" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Tampilan aplikasi</span>
+          <h2>Sederhana di depan, <em>lengkap di dalam.</em></h2>
+        </div>
+
+        <div class="screens-row">
+          <div class="screen-item reveal">
+            <div class="phone phone--shot">
+              <div class="phone-screen">
+                <div class="ph-status" aria-hidden="true"><span>9:41</span></div>
+                <img src="../assets/app/transaksi-baru.webp" width="440" height="844" loading="lazy" decoding="async" alt="Form Transaksi Baru dengan data contoh: Matcha Rp 28.000 dari dompet Tunai, kategori Makanan.">
+              </div>
+            </div>
+            <div>
+              <h3>Catat</h3>
+              <p>Isi nominal, pilih gambar kategorinya, lalu simpan.</p>
+            </div>
+          </div>
+
+          <div class="screen-item reveal">
+            <div class="phone phone--shot">
+              <div class="phone-screen">
+                <div class="ph-status" aria-hidden="true"><span>9:41</span></div>
+                <img src="../assets/app/daftar-belanja.webp" width="440" height="844" loading="lazy" decoding="async" alt="Daftar Belanja Cerdas dengan data contoh: tiga barang dicentang Rp 116.000, sisa batas hari ini Rp 122.000.">
+              </div>
+            </div>
+            <div>
+              <h3>Belanja</h3>
+              <p>Total yang dicentang langsung dibandingkan dengan sisa hari ini.</p>
+            </div>
+          </div>
+
+          <div class="screen-item reveal">
+            <div class="phone phone--shot">
+              <div class="phone-screen">
+                <div class="ph-status" aria-hidden="true"><span>9:41</span></div>
+                <img src="../assets/app/investasi.webp" width="440" height="844" loading="lazy" decoding="async" alt="Daftar Aset Investasi dengan data contoh: nilai total Rp 20.533.393 dari reksadana, emas, saham, dan kripto.">
+              </div>
+            </div>
+            <div>
+              <h3>Investasi</h3>
+              <p>Semua aset dalam satu daftar. Kas Investasi &amp; RDN adalah saldo yang kamu catat sendiri.</p>
+            </div>
+          </div>
+        </div>
+        <p class="demo-note">Tampilan aplikasi versi 1.3.9. Semua nama dan angka adalah data contoh.</p>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section id="tools">
+      <span id="tools-uangii" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Tools Uangii</span>
+          <h2>Sembilan alat bantu, <em>satu menu.</em></h2>
+          <p class="lead">Gratis dan tetap jalan tanpa internet. Hanya ekspor laporan pajak yang butuh Family VIP.</p>
+        </div>
+        <div class="tools-grid">
+          <div class="tool-group reveal">
+            <h3>Setiap hari</h3>
+            <div class="tool"><strong>Catat dari Notifikasi</strong><span>Notifikasi bank &amp; e-wallet jadi draf transaksi, diproses di HP.</span></div>
+            <div class="tool"><strong>Cek Saldo e-Money</strong><span>Tempelkan kartu ke HP yang punya NFC.</span></div>
+            <div class="tool"><strong>Split Bill &amp; Patungan</strong><span>Bagi tagihan, bagian teman otomatis jadi piutang.</span></div>
+            <div class="tool"><strong>Daftar Belanja Cerdas</strong><span>Cek rencana belanja terhadap Batas Aman Harian.</span></div>
+          </div>
+          <div class="tool-group reveal">
+            <h3>Rencana &amp; struk</h3>
+            <div class="tool"><strong>Mode Trip &amp; Event</strong><span>Anggaran liburan atau acara, terpisah dari bulanan.</span></div>
+            <div class="tool"><strong>Brankas Struk &amp; Garansi</strong><span>Foto struk dan pengingat masa garansi.</span></div>
+          </div>
+          <div class="tool-group reveal">
+            <h3>Pajak, zakat &amp; ringkasan</h3>
+            <div class="tool"><strong>Laporan Pajak (Coretax)</strong><span>Rekap harta &amp; utang untuk SPT. Ekspor XML/CSV di Family VIP.</span></div>
+            <div class="tool"><strong>Kalkulator Zakat</strong><span>Estimasi Zakat Mal &amp; Penghasilan.</span></div>
+            <div class="tool"><strong>Uangii Rewind</strong><span>Cerita keuangan bulananmu, tanpa nominal rupiah.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HARGA -->
+    <section id="paket">
+      <div class="wrap">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">Harga</span>
+          <h2>Gratis untuk mulai.</h2>
+          <p class="lead">Upgrade hanya saat butuh AI Cloud, harga otomatis, atau berbagi dengan keluarga.</p>
+        </div>
+        <div class="tiers">
+          <article class="tier reveal">
+            <span class="tier-name">Uangii Dasar</span>
+            <div class="tier-price">Rp 0 <small>/ selamanya</small></div>
+            <div class="tier-year">&nbsp;</div>
+            <ul>
+              <li>Multi-dompet &amp; multi-mata uang</li>
+              <li>Utang, kartu kredit &amp; Target Lunas</li>
+              <li>Anggaran &amp; tagihan rutin tanpa batas</li>
+              <li>Tools Uangii, 5 widget &amp; laporan PDF</li>
+              <li>Fio offline &amp; cadangan terenkripsi</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Unduh gratis</a>
+          </article>
+          <article class="tier reveal">
+            <span class="tier-name">Personal Pro</span>
+            <div class="tier-price">Rp 9.000 <small>/ bulan</small></div>
+            <div class="tier-year">atau Rp 89.000 / tahun</div>
+            <ul>
+              <li>Semua fitur Dasar</li>
+              <li>Fio AI Cloud &amp; pindai struk</li>
+              <li>Harga investasi otomatis (1x sehari)</li>
+                          </ul>
+            <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Pilih Personal Pro</a>
+          </article>
+          <article class="tier featured reveal">
+            <span class="tier-name">Family VIP · 4 akun</span>
+            <div class="tier-price">Rp 19.000 <small>/ bulan</small></div>
+            <div class="tier-year">atau Rp 119.000 / tahun</div>
+            <ul>
+              <li>Semua fitur Personal Pro</li>
+              <li>1 Host + 3 anggota keluarga</li>
+              <li>Dompet bersama, sinkron antarperangkat</li>
+              <li>Kamu yang atur data mana yang dibagikan</li>
+              <li>Ekspor laporan pajak (Coretax)</li>
+            </ul>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">Mulai Family VIP</a>
+          </article>
+        </div>
+        <p class="fine">Langganan lewat Google Play, bisa dibatalkan kapan saja. Bagikan Uangii di Story-mu untuk mendapat Pro 7 hari gratis.</p>
+      </div>
+    </section>
+
+    <!-- PRIVASI -->
+    <section id="keamanan">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Privasi</span>
+          <h2>Datamu tetap milikmu.</h2>
+        </div>
+        <div class="privacy-grid">
+          <div class="priv reveal"><strong>Tersimpan di HP</strong><p>Database dienkripsi SQLCipher AES-256 dan bisa dipakai tanpa internet.</p></div>
+          <div class="priv reveal"><strong>Bukan akses bank</strong><p>Uangii tidak bisa masuk ke rekeningmu. Catat dari Notifikasi diproses lokal; OTP dan PIN dibuang.</p></div>
+          <div class="priv reveal"><strong>Cadangan pribadi</strong><p>Cadangan terenkripsi disimpan di Google Drive milikmu sendiri.</p></div>
+          <div class="priv reveal"><strong>Sensor saldo</strong><p>Mode privasi menyamarkan nominal di semua layar, sekali ketuk.</p></div>
+        </div>
+        <a class="more-link" href="privasi.html">Pelajari cara kerja keamanannya →</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-head center reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Pertanyaan umum.</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Apakah harus membuat akun?</summary>
+            <p>Tidak. Pilih “Mulai tanpa akun” dan semua catatan tersimpan di HP. Akun Google atau Email hanya diperlukan untuk cadangan Drive, langganan, atau Ruang Keluarga.</p>
+          </details>
+          <details>
+            <summary>Apakah Uangii bisa dipakai tanpa internet?</summary>
+            <p>Bisa. Pencatatan, Tools, grafik, dan ekspor berjalan offline. Internet hanya dipakai untuk Fio AI Cloud, harga investasi otomatis, cadangan Drive, dan sinkron keluarga.</p>
+          </details>
+          <details>
+            <summary>Apakah Uangii terhubung ke rekening bank saya?</summary>
+            <p>Tidak. Uangii bukan layanan Open Banking dan tidak bisa memindahkan dana. Kamu mencatat manual, lewat Fio, atau mengaktifkan Catat dari Notifikasi yang diproses di HP.</p>
+          </details>
+          <details>
+            <summary>Bagaimana kalau HP saya hilang?</summary>
+            <p>Aktifkan cadangan terenkripsi ke Google Drive, atau simpan file cadangan bersandi, dari Pengaturan. Di HP baru, masuk dengan akun yang sama lalu pilih “Pulihkan”: cadangan terbaru langsung dipakai.</p>
+          </details>
+          <details>
+            <summary>Apa bedanya Dasar, Personal Pro, dan Family VIP?</summary>
+            <p>Dasar gratis untuk pencatatan, anggaran, Tools, dan widget. Personal Pro menambah Fio AI Cloud dan harga investasi otomatis. Family VIP menambah Ruang Keluarga untuk 4 akun dan ekspor laporan pajak.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="wrap" id="download">
+      <div class="cta reveal">
+        <img src="../assets/brand/uangii-mark.webp" width="72" height="72" alt="" loading="lazy">
+        <h2>Tahu batasnya. <em>Tenang belanjanya.</em></h2>
+        <p class="lead" style="margin:0 auto">Gratis di Google Play untuk Android.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ftrackpro.financetracker.emtitra" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M2 1.5 23 13 2 24.5Z"/></svg>
+            Unduh di Google Play
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sc-footer">
+    <div class="sc-wrap">
+      <div class="sc-foot">
+        <div>
+          <a class="sc-brand" href="index.html">
+            <img src="../assets/brand/uangii-icon.webp" width="36" height="36" alt="">
+            <span>uangii<b>.</b></span>
+          </a>
+          <p>Catatan yang lebih rapi, keputusan yang lebih jernih.</p>
+          <a class="sc-dev" href="../../">
+            <img src="../assets/logo dev.jpg" alt="">
+            <span>Dibuat oleh <strong>Emtitra Production</strong></span>
+          </a>
+        </div>
+        <div>
+          <h4>Produk</h4>
+          <nav aria-label="Produk">
+            <a href="fitur.html">Fitur lengkap</a>
+            <a href="investasi.html">Investasi &amp; RDN</a>
+            <a href="keluarga.html">Ruang Keluarga</a>
+            <a href="privasi.html">Privasi &amp; Keamanan</a>
+            <a href="../app/">Uangii Web</a>
+          </nav>
+        </div>
+        <div>
+          <h4>Bantuan</h4>
+          <nav aria-label="Bantuan">
+            <a href="../kebijakan-privasi.html">Kebijakan Privasi</a>
+            <a href="../ketentuan.html">Ketentuan Layanan</a>
+            <a href="../hapus-akun.html">Hapus Akun &amp; Data</a>
+            <a href="mailto:uangii@fintrack.digital">uangii@fintrack.digital</a>
+          </nav>
+        </div>
+      </div>
+      <div class="sc-copy">&copy; 2026 Uangii by Emtitra Production.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+
+      var items = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+
+</html>
