@@ -407,7 +407,7 @@
           <strong class="us-hero-num">Rp 4.850.000</strong>
           <div class="us-draft-actions">
             <span class="us-btn-ok">+ Setor Kas</span>
-            <span class="us-btn-no">Kelola Ruang</span>
+            <span class="us-btn-no">Kelola</span>
           </div>
         `, 'us-card-cyan')}
         ${card(`
@@ -500,7 +500,7 @@
           <strong class="us-hero-num">Rp 4.850.000</strong>
           <div class="us-draft-actions">
             <span class="us-btn-ok">+ Deposit</span>
-            <span class="us-btn-no">Manage Space</span>
+            <span class="us-btn-no">Manage</span>
           </div>
         `, 'us-card-cyan')}
         ${card(`
