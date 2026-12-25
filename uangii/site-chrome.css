@@ -46,3 +46,8 @@
 .s-tech { display: block; margin-top: .7rem; font-size: .8rem; color: #8b978f; }
 .s-mini-cta { text-align: center; }
 .s-mini-cta .u-actions { justify-content: center; }
+
+/* Screenshot aplikasi (data contoh) di halaman dalam */
+.app-shot { width: 300px; max-width: 100%; margin: 0 auto; padding: 9px; border-radius: 40px; background: #1a1d1c; border: 1px solid #333836; box-shadow: 0 30px 80px -20px rgba(0,0,0,.8); }
+.app-shot img { display: block; width: 100%; height: auto; aspect-ratio: auto; border-radius: 31px; animation: none; background: #000; }
+@media (min-width: 1000px) { #tools .tools-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
